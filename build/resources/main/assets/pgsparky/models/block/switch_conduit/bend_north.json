@@ -1,0 +1,158 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "c": "pgsparky:block/switch_conduit",
+    "particle": "pgsparky:block/switch_conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        0.25,
+        2.25
+      ],
+      "to": [
+        9,
+        2.25,
+        7
+      ],
+      "name": "along the floor",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        0.25,
+        0.25
+      ],
+      "to": [
+        9,
+        16,
+        2.25
+      ],
+      "name": "up the wall",
+      "faces": {
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        6.4,
+        11.8,
+        0.25
+      ],
+      "to": [
+        9.6,
+        12.6,
+        2.6
+      ],
+      "name": "saddle clip",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "pgsparky:block/utility_pole/small_crossarm",
+  "textures": {
+    "planks": "minecraft:block/mangrove_planks",
+    "pole": "pgsparky:block/utility_pole",
+    "particle": "minecraft:block/mangrove_planks"
+  }
+}

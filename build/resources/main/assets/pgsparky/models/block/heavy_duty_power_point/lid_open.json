@@ -1,0 +1,130 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "hd": "pgsparky:block/heavy_duty_power_point",
+    "particle": "pgsparky:block/heavy_duty_power_point"
+  },
+  "elements": [
+    {
+      "from": [
+        5.2,
+        7.05,
+        4.85
+      ],
+      "to": [
+        10.8,
+        7.65,
+        11.25
+      ],
+      "name": "lid",
+      "faces": {
+        "down": {
+          "texture": "#hd",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#hd",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.2,
+        7.05,
+        4.45
+      ],
+      "to": [
+        8.8,
+        7.65,
+        4.85
+      ],
+      "name": "lid tab",
+      "faces": {
+        "north": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

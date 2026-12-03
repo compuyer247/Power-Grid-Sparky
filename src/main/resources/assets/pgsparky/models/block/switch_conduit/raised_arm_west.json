@@ -1,0 +1,123 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "c": "pgsparky:block/switch_conduit",
+    "particle": "pgsparky:block/switch_conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        2.25,
+        7
+      ],
+      "to": [
+        7,
+        4.25,
+        9
+      ],
+      "name": "pipe",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 0
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        2.25,
+        6.4
+      ],
+      "to": [
+        3.8000000000000007,
+        4.6,
+        9.6
+      ],
+      "name": "saddle clip",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ],
+          "rotation": 270
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

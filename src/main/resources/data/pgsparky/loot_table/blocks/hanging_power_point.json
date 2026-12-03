@@ -1,0 +1,221 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pgsparky:hanging_power_point"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "1"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "2"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 2
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "3"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 3
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "4"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 4
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "5"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 5
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "6"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 6
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "7"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 7
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:chain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "length": "8"
+                  }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": 8
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "pgsparky:hanging_power_point",
+          "properties": {
+            "tile": "true"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "pgsparky:light_ceiling_tile",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:hanging_power_point",
+                  "properties": {
+                    "light_tile": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "powergrid:ceiling_tile"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "pgsparky:blocks/hanging_power_point"
+}

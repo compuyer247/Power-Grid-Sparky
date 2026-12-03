@@ -1,0 +1,431 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "pc": "pgsparky:block/photocell",
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/photocell"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        1.2,
+        11
+      ],
+      "name": "twist-lock base",
+      "faces": {
+        "north": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        1.2,
+        5.5
+      ],
+      "to": [
+        10.5,
+        5.8,
+        10.5
+      ],
+      "name": "body",
+      "faces": {
+        "north": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        5.8,
+        6
+      ],
+      "to": [
+        10,
+        6.2,
+        10
+      ],
+      "name": "window",
+      "faces": {
+        "north": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#pc",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.0,
+        0,
+        7.0
+      ],
+      "to": [
+        12.6,
+        1.2,
+        9.0
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.4,
+        1.2,
+        7.6
+      ],
+      "to": [
+        12.2,
+        1.6,
+        8.4
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.4,
+        0,
+        7.0
+      ],
+      "to": [
+        5.0,
+        1.2,
+        9.0
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.8,
+        1.2,
+        7.6
+      ],
+      "to": [
+        4.6,
+        1.6,
+        8.4
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        }
+      }
+    }
+  ]
+}

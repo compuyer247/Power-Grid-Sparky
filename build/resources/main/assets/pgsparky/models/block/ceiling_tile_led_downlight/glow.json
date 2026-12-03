@@ -1,0 +1,33 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "glow": "pgsparky:block/led/round_glow",
+    "particle": "pgsparky:block/led/round_glow"
+  },
+  "elements": [
+    {
+      "from": [
+        3.0,
+        -0.5,
+        3.0
+      ],
+      "to": [
+        13.0,
+        -0.5,
+        13.0
+      ],
+      "name": "glow",
+      "faces": {
+        "down": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

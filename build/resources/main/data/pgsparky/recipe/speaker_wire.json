@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shapeless", "category": "redstone", "ingredients": [{ "item": "powergrid:insulated_copper_wire" }, { "item": "powergrid:insulated_copper_wire" }, { "item": "powergrid:insulated_copper_wire" }, { "item": "powergrid:insulated_copper_wire" }, { "item": "minecraft:red_dye" }], "result": { "id": "pgsparky:speaker_wire", "count": 4 } }

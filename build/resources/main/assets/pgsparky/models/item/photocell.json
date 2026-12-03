@@ -1,0 +1,551 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "pc": "pgsparky:block/photocell",
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/photocell"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        4,
+        5
+      ],
+      "to": [
+        11,
+        5.2,
+        11
+      ],
+      "name": "twist-lock base",
+      "faces": {
+        "north": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#pc",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        5.2,
+        5.5
+      ],
+      "to": [
+        10.5,
+        9.8,
+        10.5
+      ],
+      "name": "body",
+      "faces": {
+        "north": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        9.8,
+        6
+      ],
+      "to": [
+        10,
+        10.2,
+        10
+      ],
+      "name": "window",
+      "faces": {
+        "north": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#pc",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#pc",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.0,
+        4,
+        7.0
+      ],
+      "to": [
+        12.6,
+        5.2,
+        9.0
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.4,
+        5.2,
+        7.6
+      ],
+      "to": [
+        12.2,
+        5.6,
+        8.4
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.4,
+        4,
+        7.0
+      ],
+      "to": [
+        5.0,
+        5.2,
+        9.0
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.8,
+        5.2,
+        7.6
+      ],
+      "to": [
+        4.6,
+        5.6,
+        8.4
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            12,
+            12,
+            14,
+            14
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

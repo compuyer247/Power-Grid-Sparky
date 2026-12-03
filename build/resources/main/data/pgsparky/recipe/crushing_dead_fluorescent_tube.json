@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "pgsparky:dead_fluorescent_tube"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:sand"
+    },
+    {
+      "chance": 0.4,
+      "id": "minecraft:bone_meal"
+    },
+    {
+      "chance": 0.05,
+      "id": "minecraft:glowstone_dust"
+    }
+  ]
+}

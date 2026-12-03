@@ -1,0 +1,62 @@
+{
+  "textures": {
+    "fan": "pgsparky:block/exhaust_fan",
+    "grille": "pgsparky:block/exhaust_fan_grille",
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/exhaust_fan"
+  },
+  "elements": [
+    {
+      "from": [
+        7.5,
+        0,
+        7.5
+      ],
+      "to": [
+        8.5,
+        1,
+        8.5
+      ],
+      "name": "stem",
+      "faces": {
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

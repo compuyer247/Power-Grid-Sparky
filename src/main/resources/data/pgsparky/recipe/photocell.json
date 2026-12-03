@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "minecraft:daylight_detector"
+    },
+    {
+      "item": "powergrid:lv_switch"
+    }
+  ],
+  "result": {
+    "id": "pgsparky:photocell",
+    "count": 1
+  }
+}

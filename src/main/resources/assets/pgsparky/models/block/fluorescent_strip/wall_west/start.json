@@ -1,0 +1,9 @@
+{
+  "parent": "pgsparky:block/fluorescent_strip/start",
+  "transform": {
+    "origin": "center",
+    "rotation": {
+      "z": 90
+    }
+  }
+}

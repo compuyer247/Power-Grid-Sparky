@@ -1,0 +1,158 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "c": "pgsparky:block/conduit",
+    "particle": "pgsparky:block/conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        2.25,
+        9
+      ],
+      "to": [
+        9,
+        4.25,
+        13.75
+      ],
+      "name": "along the tile",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        0,
+        13.75
+      ],
+      "to": [
+        9,
+        4.25,
+        15.75
+      ],
+      "name": "down through the tile",
+      "faces": {
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.800000000000001,
+        -0.4,
+        13.2
+      ],
+      "to": [
+        10.2,
+        0,
+        15.95
+      ],
+      "name": "collar under the tile",
+      "faces": {
+        "down": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

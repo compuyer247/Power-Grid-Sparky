@@ -1,0 +1,28 @@
+Power Grid: Sparky
+(formerly Power Grid: Fluorescent Lighting and Power Grid: Emergency)
+Copyright 2026 decosystem
+
+This mod is an add-on for Create: Power Grid (https://github.com/patryk3211/PowerGrid),
+Copyright 2025 patryk3211, licensed under the Apache License, Version 2.0.
+The fixture chaining logic in FluorescentFixtureBlockEntity is adapted from Power Grid's
+FactoryLightBlockEntity.
+The ceiling-tile fixture textures (textures/block/ceiling_tile_fluorescent_light/tile*.png and
+terminal.png) are taken from Power Grid's ceiling tile and factory light textures so the fixture
+matches the surrounding tiles and Power Grid's own ceiling tile lamp.
+
+The strip family's run logic (au.pgsparky.strip.fixture.strip.FluorescentStripBlockEntity) is also adapted
+from Power Grid's FactoryLightBlockEntity (Apache-2.0, patryk3211).
+
+The LED panels' run wiring (au.pgsparky.led.LedPanelBlockEntity) is also adapted from Power Grid's
+FactoryLightBlockEntity (Apache-2.0, patryk3211).
+
+The emergency exit signs, emergency lights and caution concrete (au.pgsparky.emergency) come from
+Power Grid: Emergency, first released under the MIT licence by the Power Grid: Emergency contributors.
+
+The audio side (au.pgsparky.audio: server racks, speakers, the music library and the EAS) was the separate
+"Grid Audio" mod, merged into Power Grid: Sparky.
+
+EAS messages are spoken by FreeTTS 1.2.2 (net.sf.sociaal:freetts), bundled in the jar: a speech synthesis
+system written in Java, based on Flite (CMU), with portions Copyright Sun Microsystems, Inc. and Carnegie
+Mellon University, under a BSD-style license. Only the "kevin16" voice and the CMU lexicon are included.
+See META-INF/licenses/FreeTTS-NOTICE.txt.

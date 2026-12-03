@@ -1,0 +1,597 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "face": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/center",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_north",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_east",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_south",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_west",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "north",
+            "east": "true",
+            "down": "true",
+            "west": "true"
+          },
+          {
+            "face": "north",
+            "up": "true",
+            "down": "true",
+            "west": "true"
+          },
+          {
+            "face": "north",
+            "up": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "north",
+            "up": "true",
+            "east": "true",
+            "down": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/box",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile"
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile_light"
+      }
+    },
+    {
+      "when": {
+        "face": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/tile_collar",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/center",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_north",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_east",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_south",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_west",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "south",
+            "east": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "face": "south",
+            "down": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "face": "south",
+            "down": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "south",
+            "down": "true",
+            "east": "true",
+            "up": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/box",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile"
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile_light"
+      }
+    },
+    {
+      "when": {
+        "face": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/tile_collar",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/center",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_north",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_east",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_south",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_west",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "east",
+            "south": "true",
+            "down": "true",
+            "north": "true"
+          },
+          {
+            "face": "east",
+            "up": "true",
+            "down": "true",
+            "north": "true"
+          },
+          {
+            "face": "east",
+            "up": "true",
+            "south": "true",
+            "north": "true"
+          },
+          {
+            "face": "east",
+            "up": "true",
+            "south": "true",
+            "down": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/box",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile"
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile_light"
+      }
+    },
+    {
+      "when": {
+        "face": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/tile_collar",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/center",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_north",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_east",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_south",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/arm_west",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "west",
+            "north": "true",
+            "down": "true",
+            "south": "true"
+          },
+          {
+            "face": "west",
+            "up": "true",
+            "down": "true",
+            "south": "true"
+          },
+          {
+            "face": "west",
+            "up": "true",
+            "north": "true",
+            "south": "true"
+          },
+          {
+            "face": "west",
+            "up": "true",
+            "north": "true",
+            "down": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/box",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile"
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile_light"
+      }
+    },
+    {
+      "when": {
+        "face": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/tile_collar",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/raised_center"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/raised_arm_north"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/raised_arm_east"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/raised_arm_south"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/raised_arm_west"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "down",
+            "east": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "east": "true",
+            "south": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/raised_box"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/through_tile_light"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "down": "true",
+        "up": "false",
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/drop_north"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "down": "true",
+        "up": "true",
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/drop_east"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "down": "true",
+        "up": "true",
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/drop_south"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "down": "true",
+        "up": "false",
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/switch_conduit/drop_west"
+      }
+    }
+  ]
+}

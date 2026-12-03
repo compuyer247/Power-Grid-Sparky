@@ -1,0 +1,319 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fix": "pgsparky:block/fluorescent/fixture",
+    "particle": "pgsparky:block/fluorescent/fixture"
+  },
+  "elements": [
+    {
+      "from": [
+        5.5,
+        14,
+        0.0
+      ],
+      "to": [
+        10.5,
+        16,
+        16.0
+      ],
+      "name": "channel",
+      "faces": {
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.0,
+        15,
+        0.0
+      ],
+      "to": [
+        5.5,
+        15.5,
+        16.0
+      ],
+      "name": "wing_west",
+      "rotation": {
+        "origin": [
+          5.5,
+          15.5,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5
+      },
+      "faces": {
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        15,
+        0.0
+      ],
+      "to": [
+        15.0,
+        15.5,
+        16.0
+      ],
+      "name": "wing_east",
+      "rotation": {
+        "origin": [
+          10.5,
+          15.5,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5
+      },
+      "faces": {
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        11,
+        0.0
+      ],
+      "to": [
+        9.5,
+        14,
+        1.0
+      ],
+      "name": "lamp holder",
+      "faces": {
+        "north": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        11,
+        15.0
+      ],
+      "to": [
+        9.5,
+        14,
+        16.0
+      ],
+      "name": "lamp holder",
+      "faces": {
+        "north": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "led": "pgsparky:block/led/panel",
+    "glow": "pgsparky:block/led/glow",
+    "particle": "pgsparky:block/led/panel"
+  },
+  "elements": [
+    {
+      "from": [
+        4.75,
+        14.74,
+        1
+      ],
+      "to": [
+        11.25,
+        14.74,
+        15
+      ],
+      "name": "lit diffuser",
+      "faces": {
+        "down": {
+          "texture": "#led",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "ls": "pgsparky:block/light_switch",
+    "pp": "pgsparky:block/power_point",
+    "particle": "pgsparky:block/light_switch"
+  },
+  "elements": [
+    {
+      "from": [
+        4.8,
+        8.7,
+        14.5
+      ],
+      "to": [
+        6.0,
+        10.5,
+        15.0
+      ],
+      "name": "rocker",
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          5.4,
+          9.6,
+          15.0
+        ]
+      },
+      "faces": {
+        "north": {
+          "texture": "#ls",
+          "uv": [
+            0,
+            8,
+            4,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#ls",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ls",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ls",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#ls",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

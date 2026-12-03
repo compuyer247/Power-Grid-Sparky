@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "pattern": ["TXT", "ICI"], "key": { "C": { "item": "powergrid:capacitor" }, "I": { "tag": "c:plates/iron" }, "T": { "item": "powergrid:bjt_npn" }, "X": { "item": "powergrid:transformer_core" } }, "result": { "id": "pgsparky:commercial_amp_120", "count": 1 } }

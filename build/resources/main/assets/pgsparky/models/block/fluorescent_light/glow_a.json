@@ -1,0 +1,102 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "halo": "pgsparky:block/fluorescent/halo",
+    "glow": "pgsparky:block/fluorescent/tube",
+    "particle": "pgsparky:block/fluorescent/halo"
+  },
+  "elements": [
+    {
+      "from": [
+        2.5,
+        11.0,
+        0.5
+      ],
+      "to": [
+        8.5,
+        11.0,
+        15.5
+      ],
+      "name": "halo sheet",
+      "faces": {
+        "down": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        10.0,
+        0.5
+      ],
+      "to": [
+        5.5,
+        15.0,
+        15.5
+      ],
+      "name": "halo fin",
+      "faces": {
+        "east": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        13.9,
+        1
+      ],
+      "to": [
+        8.5,
+        13.9,
+        15
+      ],
+      "name": "reflector wash",
+      "faces": {
+        "down": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

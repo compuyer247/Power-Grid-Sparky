@@ -1,0 +1,6 @@
+{
+  "parent": "pgsparky:block/exit_sign/template_ceiling_battery",
+  "textures": {
+    "face": "pgsparky:block/exit_sign/face_arrow_left_lit"
+  }
+}

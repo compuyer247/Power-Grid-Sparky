@@ -1,0 +1,213 @@
+{
+  "textures": {
+    "cab": "pgsparky:block/switchboard/cabinet",
+    "lab": "pgsparky:block/switchboard/labels",
+    "particle": "pgsparky:block/switchboard/cabinet"
+  },
+  "elements": [
+    {
+      "from": [
+        7.2,
+        2.915,
+        4.8
+      ],
+      "to": [
+        8.8,
+        4.035,
+        5.3
+      ],
+      "name": "boss",
+      "faces": {
+        "north": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.44,
+        2.675,
+        4.81
+      ],
+      "to": [
+        8.56,
+        4.275,
+        5.3
+      ],
+      "name": "boss",
+      "faces": {
+        "north": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.6,
+        2.525,
+        3.4
+      ],
+      "to": [
+        8.4,
+        4.425,
+        4.8
+      ],
+      "name": "grip",
+      "faces": {
+        "north": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#cab",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.85,
+        3.76,
+        3.38
+      ],
+      "to": [
+        8.15,
+        4.325,
+        3.4
+      ],
+      "name": "pointer",
+      "faces": {
+        "north": {
+          "texture": "#cab",
+          "uv": [
+            15,
+            15,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "hd": "pgsparky:block/heavy_duty_power_point",
+    "particle": "pgsparky:block/heavy_duty_power_point"
+  },
+  "elements": [
+    {
+      "from": [
+        5.2,
+        1.1,
+        10.65
+      ],
+      "to": [
+        10.8,
+        7.0,
+        11.25
+      ],
+      "name": "lid",
+      "faces": {
+        "north": {
+          "texture": "#hd",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.2,
+        0.7,
+        10.45
+      ],
+      "to": [
+        8.8,
+        1.1,
+        11.25
+      ],
+      "name": "lid tab",
+      "faces": {
+        "north": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#hd",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "pgsparky:block/switch_conduit/through_tile",
+  "textures": {
+    "tile": "pgsparky:block/light_ceiling_tile",
+    "particle": "pgsparky:block/light_ceiling_tile"
+  }
+}

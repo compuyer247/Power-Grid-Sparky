@@ -1,0 +1,203 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "half": "bottom"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_center"
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_arm"
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "north": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_rail"
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "east": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_rail",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "south": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_rail",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "half": "bottom",
+        "west": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/bottom_rail",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "half": "top"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_center"
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_arm"
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "north": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_rail"
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "east": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_rail",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "south": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_rail",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "west": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/top_rail",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "half": "top",
+            "north": "true"
+          },
+          {
+            "half": "top",
+            "south": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/hanger_x"
+      }
+    },
+    {
+      "when": {
+        "half": "top",
+        "north": "false",
+        "south": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/cable_tray/hanger_z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "pgsparky_utility_pole",
+  "pattern": [
+    "L",
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:cherry_log"
+    }
+  },
+  "result": {
+    "id": "pgsparky:cherry_utility_pole",
+    "count": 3
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PTP",
+    "PBP",
+    "PTP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "T": {
+      "item": "powergrid:transformer_core"
+    },
+    "B": {
+      "item": "pgsparky:large_breaker_box"
+    }
+  },
+  "result": {
+    "id": "pgsparky:power_distribution_board",
+    "count": 1
+  }
+}

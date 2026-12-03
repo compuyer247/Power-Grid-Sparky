@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "led=off,light_tile=false": {
+      "model": "pgsparky:block/ceiling_tile_led_downlight/core"
+    },
+    "led=off,light_tile=true": {
+      "model": "pgsparky:block/ceiling_tile_led_downlight/core_light"
+    },
+    "led=dim,light_tile=false": {
+      "model": "pgsparky:block/ceiling_tile_led_downlight/core"
+    },
+    "led=dim,light_tile=true": {
+      "model": "pgsparky:block/ceiling_tile_led_downlight/core_light"
+    },
+    "led=on,light_tile=false": {
+      "model": "pgsparky:block/ceiling_tile_led_downlight/core"
+    },
+    "led=on,light_tile=true": {
+      "model": "pgsparky:block/ceiling_tile_led_downlight/core_light"
+    }
+  }
+}

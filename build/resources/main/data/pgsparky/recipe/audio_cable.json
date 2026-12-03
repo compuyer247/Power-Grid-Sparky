@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "pattern": ["NWN"], "key": { "N": { "item": "minecraft:gold_nugget" }, "W": { "item": "powergrid:insulated_copper_wire" } }, "result": { "id": "pgsparky:audio_cable", "count": 2 } }

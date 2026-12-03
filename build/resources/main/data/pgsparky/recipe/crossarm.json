@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "T T",
+    "PPP",
+    "N N"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:white_terracotta"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "id": "pgsparky:crossarm",
+    "count": 1
+  }
+}

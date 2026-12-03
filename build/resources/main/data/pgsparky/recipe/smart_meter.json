@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "powergrid:energy_meter"
+    },
+    {
+      "tag": "c:glass_panes"
+    },
+    {
+      "tag": "c:dyes/white"
+    }
+  ],
+  "result": {
+    "id": "pgsparky:smart_meter",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "led": "pgsparky:block/led/panel",
+    "particle": "pgsparky:block/led/panel"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        13.79,
+        5
+      ],
+      "to": [
+        11,
+        13.79,
+        11
+      ],
+      "name": "lit lens",
+      "faces": {
+        "down": {
+          "texture": "#led",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

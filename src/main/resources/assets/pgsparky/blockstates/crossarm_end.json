@@ -1,0 +1,169 @@
+{
+  "variants": {
+    "facing=north,wood=oak": {
+      "model": "pgsparky:block/utility_pole/oak_crossarm_end"
+    },
+    "facing=east,wood=oak": {
+      "model": "pgsparky:block/utility_pole/oak_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=oak": {
+      "model": "pgsparky:block/utility_pole/oak_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=oak": {
+      "model": "pgsparky:block/utility_pole/oak_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=spruce": {
+      "model": "pgsparky:block/utility_pole/spruce_crossarm_end"
+    },
+    "facing=east,wood=spruce": {
+      "model": "pgsparky:block/utility_pole/spruce_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=spruce": {
+      "model": "pgsparky:block/utility_pole/spruce_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=spruce": {
+      "model": "pgsparky:block/utility_pole/spruce_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=birch": {
+      "model": "pgsparky:block/utility_pole/birch_crossarm_end"
+    },
+    "facing=east,wood=birch": {
+      "model": "pgsparky:block/utility_pole/birch_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=birch": {
+      "model": "pgsparky:block/utility_pole/birch_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=birch": {
+      "model": "pgsparky:block/utility_pole/birch_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=jungle": {
+      "model": "pgsparky:block/utility_pole/jungle_crossarm_end"
+    },
+    "facing=east,wood=jungle": {
+      "model": "pgsparky:block/utility_pole/jungle_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=jungle": {
+      "model": "pgsparky:block/utility_pole/jungle_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=jungle": {
+      "model": "pgsparky:block/utility_pole/jungle_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=acacia": {
+      "model": "pgsparky:block/utility_pole/acacia_crossarm_end"
+    },
+    "facing=east,wood=acacia": {
+      "model": "pgsparky:block/utility_pole/acacia_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=acacia": {
+      "model": "pgsparky:block/utility_pole/acacia_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=acacia": {
+      "model": "pgsparky:block/utility_pole/acacia_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=dark_oak": {
+      "model": "pgsparky:block/utility_pole/dark_oak_crossarm_end"
+    },
+    "facing=east,wood=dark_oak": {
+      "model": "pgsparky:block/utility_pole/dark_oak_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=dark_oak": {
+      "model": "pgsparky:block/utility_pole/dark_oak_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=dark_oak": {
+      "model": "pgsparky:block/utility_pole/dark_oak_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=mangrove": {
+      "model": "pgsparky:block/utility_pole/mangrove_crossarm_end"
+    },
+    "facing=east,wood=mangrove": {
+      "model": "pgsparky:block/utility_pole/mangrove_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=mangrove": {
+      "model": "pgsparky:block/utility_pole/mangrove_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=mangrove": {
+      "model": "pgsparky:block/utility_pole/mangrove_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=cherry": {
+      "model": "pgsparky:block/utility_pole/cherry_crossarm_end"
+    },
+    "facing=east,wood=cherry": {
+      "model": "pgsparky:block/utility_pole/cherry_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=cherry": {
+      "model": "pgsparky:block/utility_pole/cherry_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=cherry": {
+      "model": "pgsparky:block/utility_pole/cherry_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=bamboo": {
+      "model": "pgsparky:block/utility_pole/bamboo_crossarm_end"
+    },
+    "facing=east,wood=bamboo": {
+      "model": "pgsparky:block/utility_pole/bamboo_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=bamboo": {
+      "model": "pgsparky:block/utility_pole/bamboo_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=bamboo": {
+      "model": "pgsparky:block/utility_pole/bamboo_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=crimson": {
+      "model": "pgsparky:block/utility_pole/crimson_crossarm_end"
+    },
+    "facing=east,wood=crimson": {
+      "model": "pgsparky:block/utility_pole/crimson_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=crimson": {
+      "model": "pgsparky:block/utility_pole/crimson_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=crimson": {
+      "model": "pgsparky:block/utility_pole/crimson_crossarm_end",
+      "y": 270
+    },
+    "facing=north,wood=warped": {
+      "model": "pgsparky:block/utility_pole/warped_crossarm_end"
+    },
+    "facing=east,wood=warped": {
+      "model": "pgsparky:block/utility_pole/warped_crossarm_end",
+      "y": 90
+    },
+    "facing=south,wood=warped": {
+      "model": "pgsparky:block/utility_pole/warped_crossarm_end",
+      "y": 180
+    },
+    "facing=west,wood=warped": {
+      "model": "pgsparky:block/utility_pole/warped_crossarm_end",
+      "y": 270
+    }
+  }
+}

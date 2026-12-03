@@ -1,0 +1,362 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "z",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/core"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/core_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_neg": "false",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_neg"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_neg": "false",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_neg_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_neg": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_neg"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_neg": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_neg_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_pos": "false",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_pos"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_pos": "false",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_pos_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_pos": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_pos"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "link_pos": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_pos_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_off"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_preheat"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_on"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_dead"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_off"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_preheat"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_on"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_dead"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/core",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/core_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_neg": "false",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_neg": "false",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_neg_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_neg": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_neg": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_neg_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_pos": "false",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_pos": "false",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/end_pos_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_pos": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "link_pos": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/link_pos_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_a_dead",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/ceiling_tile_fluorescent_light/tube_b_dead",
+        "y": 270
+      }
+    }
+  ]
+}

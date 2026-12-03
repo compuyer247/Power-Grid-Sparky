@@ -1,0 +1,525 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "c": "pgsparky:block/conduit",
+    "particle": "pgsparky:block/conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        5.25,
+        9
+      ],
+      "to": [
+        9,
+        7.25,
+        16
+      ],
+      "name": "pipe",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.4,
+        5.25,
+        12.2
+      ],
+      "to": [
+        9.6,
+        7.6,
+        13
+      ],
+      "name": "saddle clip",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        5.05,
+        4
+      ],
+      "to": [
+        12,
+        9.5,
+        12
+      ],
+      "name": "terminal box",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.4,
+        9.5,
+        7.3
+      ],
+      "to": [
+        10.8,
+        10.7,
+        8.7
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.75,
+        10.7,
+        7.65
+      ],
+      "to": [
+        10.45,
+        10.9,
+        8.35
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.2,
+        9.5,
+        7.3
+      ],
+      "to": [
+        6.6,
+        10.7,
+        8.7
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.55,
+        10.7,
+        7.65
+      ],
+      "to": [
+        6.25,
+        10.9,
+        8.35
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    }
+  }
+}

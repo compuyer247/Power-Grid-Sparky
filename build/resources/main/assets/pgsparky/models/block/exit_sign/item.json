@@ -1,0 +1,435 @@
+{
+  "ambientocclusion": false,
+  "gui_light": "front",
+  "textures": {
+    "particle": "pgsparky:block/exit_sign/housing",
+    "housing": "pgsparky:block/exit_sign/housing",
+    "terminal": "pgsparky:block/common/terminal",
+    "face": "pgsparky:block/exit_sign/face_man_right_lit"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        4,
+        7.25
+      ],
+      "to": [
+        15,
+        12,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#housing"
+        },
+        "east": {
+          "texture": "#housing"
+        },
+        "south": {
+          "texture": "#housing"
+        },
+        "west": {
+          "texture": "#housing"
+        },
+        "up": {
+          "texture": "#housing"
+        },
+        "down": {
+          "texture": "#housing"
+        }
+      },
+      "name": "housing"
+    },
+    {
+      "from": [
+        1.5,
+        4.5,
+        6.75
+      ],
+      "to": [
+        14.5,
+        11.5,
+        7.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#face",
+          "uv": [
+            0,
+            0,
+            13,
+            7
+          ]
+        },
+        "up": {
+          "texture": "#face",
+          "uv": [
+            0,
+            0,
+            13,
+            0.5
+          ]
+        },
+        "down": {
+          "texture": "#face",
+          "uv": [
+            0,
+            6.5,
+            13,
+            7
+          ]
+        },
+        "east": {
+          "texture": "#face",
+          "uv": [
+            0,
+            0,
+            0.5,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#face",
+          "uv": [
+            12.5,
+            0,
+            13,
+            7
+          ]
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      },
+      "name": "panel_north"
+    },
+    {
+      "from": [
+        1.5,
+        4.5,
+        8.75
+      ],
+      "to": [
+        14.5,
+        11.5,
+        9.25
+      ],
+      "faces": {
+        "south": {
+          "texture": "#face",
+          "uv": [
+            13,
+            0,
+            0,
+            7
+          ]
+        },
+        "up": {
+          "texture": "#face",
+          "uv": [
+            0,
+            0,
+            13,
+            0.5
+          ]
+        },
+        "down": {
+          "texture": "#face",
+          "uv": [
+            0,
+            6.5,
+            13,
+            7
+          ]
+        },
+        "east": {
+          "texture": "#face",
+          "uv": [
+            0,
+            0,
+            0.5,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#face",
+          "uv": [
+            12.5,
+            0,
+            13,
+            7
+          ]
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      },
+      "name": "panel_south"
+    },
+    {
+      "from": [
+        5,
+        12,
+        7.5
+      ],
+      "to": [
+        6,
+        13,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        }
+      },
+      "name": "terminal_active"
+    },
+    {
+      "from": [
+        10,
+        12,
+        7.5
+      ],
+      "to": [
+        11,
+        13,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#terminal",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        }
+      },
+      "name": "terminal_neutral"
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        15,
+        200,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        10,
+        -0.5
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

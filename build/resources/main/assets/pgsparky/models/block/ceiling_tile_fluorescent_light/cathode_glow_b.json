@@ -1,0 +1,148 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "halo": "pgsparky:block/fluorescent/halo",
+    "glow": "pgsparky:block/fluorescent/tube",
+    "particle": "pgsparky:block/fluorescent/halo"
+  },
+  "elements": [
+    {
+      "from": [
+        9.35,
+        2.35,
+        1.5
+      ],
+      "to": [
+        11.65,
+        4.65,
+        3.5
+      ],
+      "name": "cathode glow",
+      "faces": {
+        "north": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.35,
+        2.35,
+        12.5
+      ],
+      "to": [
+        11.65,
+        4.65,
+        14.5
+      ],
+      "name": "cathode glow",
+      "faces": {
+        "north": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            6,
+            4,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

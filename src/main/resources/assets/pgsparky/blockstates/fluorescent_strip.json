@@ -1,0 +1,164 @@
+{
+  "variants": {
+    "axis=z,mount=ceiling,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/single"
+    },
+    "axis=x,mount=ceiling,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/single",
+      "y": 270
+    },
+    "axis=z,mount=wall_neg,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/single"
+    },
+    "axis=z,mount=wall_pos,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/single"
+    },
+    "axis=x,mount=wall_pos,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/single",
+      "y": 270
+    },
+    "axis=x,mount=wall_neg,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/single",
+      "y": 270
+    },
+    "axis=x,mount=upright_neg,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/single",
+      "x": 90
+    },
+    "axis=z,mount=upright_pos,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/single",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,mount=upright_pos,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/single",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,mount=upright_neg,part=single": {
+      "model": "pgsparky:block/fluorescent_strip/single",
+      "x": 90,
+      "y": 270
+    },
+    "axis=z,mount=ceiling,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/start"
+    },
+    "axis=x,mount=ceiling,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/start",
+      "y": 270
+    },
+    "axis=z,mount=wall_neg,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/start"
+    },
+    "axis=z,mount=wall_pos,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/start"
+    },
+    "axis=x,mount=wall_pos,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/start",
+      "y": 270
+    },
+    "axis=x,mount=wall_neg,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/start",
+      "y": 270
+    },
+    "axis=x,mount=upright_neg,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/start",
+      "x": 90
+    },
+    "axis=z,mount=upright_pos,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/start",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,mount=upright_pos,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/start",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,mount=upright_neg,part=start": {
+      "model": "pgsparky:block/fluorescent_strip/start",
+      "x": 90,
+      "y": 270
+    },
+    "axis=z,mount=ceiling,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/middle"
+    },
+    "axis=x,mount=ceiling,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/middle",
+      "y": 270
+    },
+    "axis=z,mount=wall_neg,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/middle"
+    },
+    "axis=z,mount=wall_pos,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/middle"
+    },
+    "axis=x,mount=wall_pos,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/middle",
+      "y": 270
+    },
+    "axis=x,mount=wall_neg,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/middle",
+      "y": 270
+    },
+    "axis=x,mount=upright_neg,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/middle",
+      "x": 90
+    },
+    "axis=z,mount=upright_pos,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/middle",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,mount=upright_pos,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/middle",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,mount=upright_neg,part=middle": {
+      "model": "pgsparky:block/fluorescent_strip/middle",
+      "x": 90,
+      "y": 270
+    },
+    "axis=z,mount=ceiling,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/end"
+    },
+    "axis=x,mount=ceiling,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/end",
+      "y": 270
+    },
+    "axis=z,mount=wall_neg,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/end"
+    },
+    "axis=z,mount=wall_pos,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/end"
+    },
+    "axis=x,mount=wall_pos,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/wall_west/end",
+      "y": 270
+    },
+    "axis=x,mount=wall_neg,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/wall_east/end",
+      "y": 270
+    },
+    "axis=x,mount=upright_neg,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/end",
+      "x": 90
+    },
+    "axis=z,mount=upright_pos,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/end",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,mount=upright_pos,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/end",
+      "x": 90,
+      "y": 180
+    },
+    "axis=z,mount=upright_neg,part=end": {
+      "model": "pgsparky:block/fluorescent_strip/end",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

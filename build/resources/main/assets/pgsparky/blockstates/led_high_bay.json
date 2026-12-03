@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "led=off": {
+      "model": "pgsparky:block/led_high_bay/block"
+    },
+    "led=dim": {
+      "model": "pgsparky:block/led_high_bay/block"
+    },
+    "led=on": {
+      "model": "pgsparky:block/led_high_bay/block"
+    }
+  }
+}

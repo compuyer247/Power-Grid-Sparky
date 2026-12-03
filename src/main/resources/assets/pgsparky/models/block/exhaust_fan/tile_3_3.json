@@ -1,0 +1,287 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fan": "pgsparky:block/exhaust_fan",
+    "grille": "pgsparky:block/exhaust_fan_grille",
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/exhaust_fan"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        1.0,
+        2,
+        16
+      ],
+      "name": "tile border",
+      "faces": {
+        "down": {
+          "texture": "#tile",
+          "uv": [
+            0.0,
+            8.0,
+            0.5,
+            16.0
+          ],
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#tile",
+          "uv": [
+            0.0,
+            0.0,
+            0.5,
+            8.0
+          ]
+        },
+        "north": {
+          "texture": "#tile",
+          "uv": [
+            8.0,
+            0,
+            8.5,
+            1
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#tile",
+          "uv": [
+            8.0,
+            0,
+            8.5,
+            1
+          ],
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#tile",
+          "uv": [
+            8.0,
+            0,
+            16.0,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#tile",
+          "uv": [
+            8.0,
+            0,
+            16.0,
+            1
+          ],
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        1.0,
+        -0.4,
+        0
+      ],
+      "to": [
+        3.5,
+        0.8,
+        16
+      ],
+      "name": "fascia",
+      "faces": {
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            2.439,
+            0.0,
+            5.561,
+            8.0
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            2.439,
+            0.0,
+            5.561,
+            8.0
+          ]
+        },
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            2.439,
+            8.0,
+            5.561
+          ]
+        },
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            2.439,
+            8.0,
+            5.561
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        0.0,
+        0
+      ],
+      "to": [
+        16,
+        0.25,
+        16
+      ],
+      "name": "grille",
+      "faces": {
+        "down": {
+          "texture": "#grille",
+          "uv": [
+            3.5,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#grille",
+          "uv": [
+            3.5,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        0.8,
+        0
+      ],
+      "to": [
+        2.0,
+        8.5,
+        16
+      ],
+      "name": "housing wall",
+      "faces": {
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            5.2727,
+            8.0,
+            6.7273,
+            12.0
+          ]
+        },
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            1.2727,
+            8.0,
+            2.7273,
+            12.0
+          ]
+        },
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            9.2727,
+            8.0,
+            10.7273
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        8.0,
+        0
+      ],
+      "to": [
+        16,
+        8.5,
+        16
+      ],
+      "name": "housing top",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            9.2727,
+            1.2727,
+            10.7273
+          ]
+        },
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            9.2727,
+            5.2727,
+            10.7273
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        7.4,
+        7.2
+      ],
+      "to": [
+        16,
+        8.0,
+        8.8
+      ],
+      "name": "bracket",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            8.0,
+            5.2727,
+            12.0
+          ]
+        },
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            6.7273,
+            8.0,
+            8.0,
+            12.0
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            8.0,
+            5.2727,
+            12.0
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "m": "pgsparky:block/smart_meter",
+    "particle": "pgsparky:block/smart_meter"
+  },
+  "elements": [
+    {
+      "from": [
+        10.6,
+        9.4,
+        11.45
+      ],
+      "to": [
+        11.4,
+        10.0,
+        11.5
+      ],
+      "name": "led",
+      "faces": {
+        "north": {
+          "texture": "#m",
+          "uv": [
+            10,
+            8,
+            12,
+            10
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "maintained=false,status=off": {
+      "model": "pgsparky:block/emergency_light/surface_off"
+    },
+    "maintained=true,status=off": {
+      "model": "pgsparky:block/emergency_light/surface_off"
+    },
+    "maintained=false,status=mains": {
+      "model": "pgsparky:block/emergency_light/surface_standby"
+    },
+    "maintained=true,status=mains": {
+      "model": "pgsparky:block/emergency_light/surface_maintained"
+    },
+    "maintained=false,status=battery": {
+      "model": "pgsparky:block/emergency_light/surface_battery"
+    },
+    "maintained=true,status=battery": {
+      "model": "pgsparky:block/emergency_light/surface_battery"
+    },
+    "maintained=false,status=low": {
+      "model": "pgsparky:block/emergency_light/surface_low"
+    },
+    "maintained=true,status=low": {
+      "model": "pgsparky:block/emergency_light/surface_low"
+    }
+  }
+}

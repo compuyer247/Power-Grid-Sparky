@@ -1,0 +1,8 @@
+{
+  "parent": "pgsparky:block/utility_pole/post",
+  "textures": {
+    "log": "minecraft:block/bamboo_block",
+    "top": "minecraft:block/bamboo_block_top",
+    "particle": "minecraft:block/bamboo_block"
+  }
+}

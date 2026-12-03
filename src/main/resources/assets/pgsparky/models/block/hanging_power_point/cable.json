@@ -1,0 +1,112 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "hp": "pgsparky:block/hanging_power_point",
+    "particle": "pgsparky:block/hanging_power_point"
+  },
+  "elements": [
+    {
+      "from": [
+        7.65,
+        0,
+        7.65
+      ],
+      "to": [
+        8.35,
+        16,
+        8.35
+      ],
+      "name": "drop cable",
+      "faces": {
+        "north": {
+          "texture": "#hp",
+          "uv": [
+            12,
+            4,
+            14,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#hp",
+          "uv": [
+            12,
+            4,
+            14,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#hp",
+          "uv": [
+            12,
+            4,
+            14,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#hp",
+          "uv": [
+            12,
+            4,
+            14,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8.75,
+        0,
+        8.75
+      ],
+      "to": [
+        9.0,
+        16,
+        9.0
+      ],
+      "name": "catenary wire",
+      "faces": {
+        "north": {
+          "texture": "#hp",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#hp",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#hp",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#hp",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        }
+      }
+    }
+  ]
+}

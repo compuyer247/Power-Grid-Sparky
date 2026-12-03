@@ -1,0 +1,97 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/core"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "single|start"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/end_neg"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "middle|end"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/link_neg"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "single|end"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/end_pos"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "middle|start"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/link_pos"
+      }
+    },
+    {
+      "when": {
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/core",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "single|start"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/end_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "middle|end"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/link_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "single|end"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/end_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "middle|start"
+      },
+      "apply": {
+        "model": "pgsparky:block/led_panel/link_pos",
+        "y": 270
+      }
+    }
+  ]
+}

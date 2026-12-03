@@ -1,0 +1,205 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fan": "pgsparky:block/exhaust_fan",
+    "grille": "pgsparky:block/exhaust_fan_grille",
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/exhaust_fan"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0.0,
+        0
+      ],
+      "to": [
+        16,
+        0.25,
+        16
+      ],
+      "name": "grille",
+      "faces": {
+        "down": {
+          "texture": "#grille",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#grille",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8.0,
+        0
+      ],
+      "to": [
+        16,
+        8.5,
+        16
+      ],
+      "name": "housing top",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            1.2727,
+            9.2727,
+            2.7273,
+            10.7273
+          ]
+        },
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            5.2727,
+            9.2727,
+            6.7273,
+            10.7273
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        7.4,
+        7.2
+      ],
+      "to": [
+        16,
+        8.0,
+        8.8
+      ],
+      "name": "bracket",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            5.2727,
+            8.0,
+            6.7273,
+            12.0
+          ]
+        },
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            5.2727,
+            8.0,
+            6.7273,
+            12.0
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            5.2727,
+            8.0,
+            6.7273,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.2,
+        7.4,
+        0
+      ],
+      "to": [
+        8.8,
+        8.0,
+        7.2
+      ],
+      "name": "bracket",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            8.0,
+            8.0,
+            9.3585
+          ]
+        },
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            8.0,
+            5.3585,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            6.6415,
+            8.0,
+            8.0,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.2,
+        7.4,
+        8.8
+      ],
+      "to": [
+        8.8,
+        8.0,
+        16
+      ],
+      "name": "bracket",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            10.6415,
+            8.0,
+            12.0
+          ]
+        },
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            6.6415,
+            8.0,
+            8.0,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            8.0,
+            5.3585,
+            12.0
+          ]
+        }
+      }
+    }
+  ]
+}

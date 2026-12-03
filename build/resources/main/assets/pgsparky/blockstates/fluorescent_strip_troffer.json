@@ -1,0 +1,210 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "z",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/core"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/core_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "single|start",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_neg"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "single|start",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_neg_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "middle|end",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_neg"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "middle|end",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_neg_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "single|end",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_pos"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "single|end",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_pos_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "middle|start",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_pos"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "part": "middle|start",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_pos_light"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/core",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/core_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "single|start",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "single|start",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_neg_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "middle|end",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "middle|end",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_neg_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "single|end",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "single|end",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/end_pos_light",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "middle|start",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "part": "middle|start",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_strip_troffer/link_pos_light",
+        "y": 270
+      }
+    }
+  ]
+}

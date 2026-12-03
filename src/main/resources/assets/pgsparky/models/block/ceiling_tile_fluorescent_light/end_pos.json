@@ -1,0 +1,124 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "fix": "pgsparky:block/fluorescent/fixture",
+    "particle": "powergrid:block/ceiling_tile/ceiling_tile"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        15
+      ],
+      "to": [
+        14,
+        2,
+        16
+      ],
+      "name": "tile_south",
+      "faces": {
+        "down": {
+          "texture": "#tile",
+          "uv": [
+            1.0,
+            15.5,
+            7.0,
+            16.0
+          ],
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#tile",
+          "uv": [
+            1.0,
+            7.5,
+            7.0,
+            8.0
+          ]
+        },
+        "north": {
+          "texture": "#tile",
+          "uv": [
+            9.0,
+            0,
+            15.0,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#tile",
+          "uv": [
+            9.0,
+            0,
+            15.0,
+            1
+          ],
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#tile",
+          "uv": [
+            15.5,
+            0,
+            16.0,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#tile",
+          "uv": [
+            15.5,
+            0,
+            16.0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        2,
+        15
+      ],
+      "to": [
+        14.5,
+        9,
+        15.5
+      ],
+      "name": "recess_south",
+      "faces": {
+        "north": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

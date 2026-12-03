@@ -1,0 +1,78 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "halo": "pgsparky:block/fluorescent/halo",
+    "glow": "pgsparky:block/fluorescent/tube",
+    "particle": "pgsparky:block/fluorescent/halo"
+  },
+  "elements": [
+    {
+      "from": [
+        3.0,
+        11.0,
+        0.5
+      ],
+      "to": [
+        13.0,
+        11.0,
+        15.5
+      ],
+      "name": "halo sheet",
+      "faces": {
+        "down": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8.0,
+        10.0,
+        0.5
+      ],
+      "to": [
+        8.0,
+        15.0,
+        15.5
+      ],
+      "name": "halo fin",
+      "faces": {
+        "east": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#halo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "rotation": 90
+        }
+      }
+    }
+  ]
+}

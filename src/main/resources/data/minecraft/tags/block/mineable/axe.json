@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "pgsparky:ceiling_tile_emergency_light",
+    "pgsparky:light_ceiling_tile",
+    "pgsparky:oak_utility_pole",
+    "pgsparky:spruce_utility_pole",
+    "pgsparky:birch_utility_pole",
+    "pgsparky:jungle_utility_pole",
+    "pgsparky:acacia_utility_pole",
+    "pgsparky:dark_oak_utility_pole",
+    "pgsparky:mangrove_utility_pole",
+    "pgsparky:cherry_utility_pole",
+    "pgsparky:bamboo_utility_pole",
+    "pgsparky:crimson_utility_pole",
+    "pgsparky:warped_utility_pole",
+    "pgsparky:crossarm_end"
+  ]
+}

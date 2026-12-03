@@ -1,0 +1,310 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "c": "pgsparky:block/conduit",
+    "particle": "pgsparky:block/conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0.05,
+        4
+      ],
+      "to": [
+        12,
+        4.5,
+        12
+      ],
+      "name": "terminal box",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            8,
+            14,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.4,
+        4.5,
+        7.3
+      ],
+      "to": [
+        10.8,
+        5.7,
+        8.7
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            8,
+            12,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.75,
+        5.7,
+        7.65
+      ],
+      "to": [
+        10.45,
+        5.9,
+        8.35
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.2,
+        4.5,
+        7.3
+      ],
+      "to": [
+        6.6,
+        5.7,
+        8.7
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            10,
+            12,
+            12,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.55,
+        5.7,
+        7.65
+      ],
+      "to": [
+        6.25,
+        5.9,
+        8.35
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            14,
+            12,
+            16,
+            14
+          ]
+        }
+      }
+    }
+  ]
+}

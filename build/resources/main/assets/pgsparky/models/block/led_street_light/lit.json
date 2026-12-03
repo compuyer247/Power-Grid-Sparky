@@ -1,0 +1,33 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "sl": "pgsparky:block/street_light",
+    "particle": "pgsparky:block/street_light"
+  },
+  "elements": [
+    {
+      "from": [
+        5.28,
+        10.78,
+        1.58
+      ],
+      "to": [
+        10.72,
+        10.78,
+        9.82
+      ],
+      "name": "lit lens",
+      "faces": {
+        "down": {
+          "texture": "#sl",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

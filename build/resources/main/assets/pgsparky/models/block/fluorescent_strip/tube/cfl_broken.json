@@ -1,0 +1,271 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "tube": "pgsparky:block/fluorescent/tube",
+    "particle": "pgsparky:block/fluorescent/tube"
+  },
+  "elements": [
+    {
+      "from": [
+        5.5,
+        0.5,
+        5.5
+      ],
+      "to": [
+        10.5,
+        3,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        },
+        "down": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            4,
+            16,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        3,
+        7.25
+      ],
+      "to": [
+        7.5,
+        10,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "south": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            3,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        8.5,
+        3,
+        7.25
+      ],
+      "to": [
+        10.0,
+        10,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "south": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            4,
+            7,
+            6
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            3,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        10,
+        7.25
+      ],
+      "to": [
+        10,
+        11,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            5,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            5,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            5,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            5,
+            5
+          ]
+        },
+        "up": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            5,
+            5
+          ]
+        },
+        "down": {
+          "texture": "#tube",
+          "uv": [
+            1,
+            4,
+            5,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}

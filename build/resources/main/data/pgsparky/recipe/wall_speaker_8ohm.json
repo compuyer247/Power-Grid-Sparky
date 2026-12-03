@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "pattern": ["WDW", "WWW"], "key": { "D": { "item": "pgsparky:speaker_driver" }, "W": { "tag": "minecraft:planks" } }, "result": { "id": "pgsparky:wall_speaker_8ohm", "count": 1 } }

@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=north,led=off": {
+      "model": "pgsparky:block/led_downlight/block"
+    },
+    "facing=north,led=dim": {
+      "model": "pgsparky:block/led_downlight/block"
+    },
+    "facing=north,led=on": {
+      "model": "pgsparky:block/led_downlight/block"
+    },
+    "facing=east,led=off": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 90
+    },
+    "facing=east,led=dim": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 90
+    },
+    "facing=east,led=on": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 90
+    },
+    "facing=south,led=off": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 180
+    },
+    "facing=south,led=dim": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 180
+    },
+    "facing=south,led=on": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 180
+    },
+    "facing=west,led=off": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 270
+    },
+    "facing=west,led=dim": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 270
+    },
+    "facing=west,led=on": {
+      "model": "pgsparky:block/led_downlight/block",
+      "y": 270
+    }
+  }
+}

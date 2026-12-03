@@ -1,0 +1,392 @@
+{
+  "fluorescent.starter": {
+    "subtitle": "subtitles.pgsparky.starter",
+    "sounds": [
+      {
+        "name": "pgsparky:starter_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:starter_2",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:starter_3",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "fluorescent.strike": {
+    "subtitle": "subtitles.pgsparky.strike",
+    "sounds": [
+      {
+        "name": "pgsparky:strike_1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:strike_2",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:strike_3",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "fluorescent.energize": {
+    "subtitle": "subtitles.pgsparky.energize",
+    "sounds": [
+      {
+        "name": "pgsparky:energize_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:energize_2",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "fluorescent.off": {
+    "subtitle": "subtitles.pgsparky.off",
+    "sounds": [
+      {
+        "name": "pgsparky:off",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "fluorescent.hum": {
+    "subtitle": "subtitles.pgsparky.hum",
+    "sounds": [
+      {
+        "name": "pgsparky:hum",
+        "attenuation_distance": 5
+      }
+    ]
+  },
+  "fluorescent.burnout": {
+    "subtitle": "subtitles.pgsparky.burnout",
+    "sounds": [
+      {
+        "name": "pgsparky:burnout",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "fluorescent.tube_insert": {
+    "subtitle": "subtitles.pgsparky.tube_insert",
+    "sounds": [
+      {
+        "name": "pgsparky:tube_insert",
+        "attenuation_distance": 8
+      }
+    ]
+  },
+  "fluorescent.tube_remove": {
+    "subtitle": "subtitles.pgsparky.tube_remove",
+    "sounds": [
+      {
+        "name": "pgsparky:tube_remove",
+        "attenuation_distance": 8
+      }
+    ]
+  },
+  "tube.starter": {
+    "subtitle": "subtitles.pgsparky.tube.starter",
+    "sounds": [
+      {
+        "name": "pgsparky:tube/starter1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:tube/starter2",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:tube/starter3",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "tube.ping": {
+    "subtitle": "subtitles.pgsparky.tube.ping",
+    "sounds": [
+      {
+        "name": "pgsparky:tube/ping1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:tube/ping2",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:tube/ping3",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "tube.strike": {
+    "subtitle": "subtitles.pgsparky.tube.strike",
+    "sounds": [
+      {
+        "name": "pgsparky:tube/strike1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:tube/strike2",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "tube.flicker": {
+    "subtitle": "subtitles.pgsparky.tube.flicker",
+    "sounds": [
+      {
+        "name": "pgsparky:tube/flicker1"
+      },
+      {
+        "name": "pgsparky:tube/flicker2"
+      },
+      {
+        "name": "pgsparky:tube/flicker3"
+      }
+    ]
+  },
+  "tube.off": {
+    "subtitle": "subtitles.pgsparky.tube.off",
+    "sounds": [
+      {
+        "name": "pgsparky:tube/off1"
+      }
+    ]
+  },
+  "tube.pop": {
+    "subtitle": "subtitles.pgsparky.tube.pop",
+    "sounds": [
+      {
+        "name": "pgsparky:tube/pop1"
+      }
+    ]
+  },
+  "tube.hum": {
+    "subtitle": "subtitles.pgsparky.tube.hum",
+    "sounds": [
+      {
+        "name": "pgsparky:tube/hum",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "led.click": {
+    "subtitle": "subtitles.pgsparky.led.click",
+    "sounds": [
+      {
+        "name": "pgsparky:led/click1",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "pgsparky:led/click2",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "pgsparky:led/click3",
+        "attenuation_distance": 8
+      }
+    ]
+  },
+  "led.fault": {
+    "subtitle": "subtitles.pgsparky.led.fault",
+    "sounds": [
+      {
+        "name": "pgsparky:led/fault1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:led/fault2",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "led.whine": {
+    "subtitle": "subtitles.pgsparky.led.whine",
+    "sounds": [
+      {
+        "name": "pgsparky:led/whine",
+        "attenuation_distance": 6
+      }
+    ]
+  },
+  "switchboard.knob": {
+    "subtitle": "subtitles.pgsparky.switchboard.knob",
+    "sounds": [
+      {
+        "name": "pgsparky:switchboard/knob1",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "pgsparky:switchboard/knob2",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "pgsparky:switchboard/knob3",
+        "attenuation_distance": 8
+      }
+    ]
+  },
+  "switchboard.contactor_on": {
+    "subtitle": "subtitles.pgsparky.switchboard.contactor_on",
+    "sounds": [
+      {
+        "name": "pgsparky:switchboard/contactor_on1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:switchboard/contactor_on2",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "switchboard.contactor_off": {
+    "subtitle": "subtitles.pgsparky.switchboard.contactor_off",
+    "sounds": [
+      {
+        "name": "pgsparky:switchboard/contactor_off1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "pgsparky:switchboard/contactor_off2",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "switchboard.trip": {
+    "subtitle": "subtitles.pgsparky.switchboard.trip",
+    "sounds": [
+      {
+        "name": "pgsparky:switchboard/trip1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:switchboard/trip2",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "switchboard.hum": {
+    "subtitle": "subtitles.pgsparky.switchboard.hum",
+    "sounds": [
+      {
+        "name": "pgsparky:switchboard/hum",
+        "attenuation_distance": 5
+      }
+    ]
+  },
+  "switchboard.main_on": {
+    "subtitle": "subtitles.pgsparky.switchboard.main_on",
+    "sounds": [
+      {
+        "name": "pgsparky:switchboard/main_on1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "pgsparky:switchboard/main_on2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "switchboard.main_off": {
+    "subtitle": "subtitles.pgsparky.switchboard.main_off",
+    "sounds": [
+      {
+        "name": "pgsparky:switchboard/main_off1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "pgsparky:switchboard/main_off2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "light_switch.on": {
+    "subtitle": "subtitles.pgsparky.light_switch.on",
+    "sounds": [
+      {
+        "name": "pgsparky:light_switch/on1",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "pgsparky:light_switch/on2",
+        "attenuation_distance": 8
+      }
+    ]
+  },
+  "light_switch.off": {
+    "subtitle": "subtitles.pgsparky.light_switch.off",
+    "sounds": [
+      {
+        "name": "pgsparky:light_switch/off1",
+        "attenuation_distance": 8
+      },
+      {
+        "name": "pgsparky:light_switch/off2",
+        "attenuation_distance": 8
+      }
+    ]
+  },
+  "breaker.on": {
+    "subtitle": "subtitles.pgsparky.breaker.on",
+    "sounds": [
+      {
+        "name": "pgsparky:breaker/on1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:breaker/on2",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:breaker/on3",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "breaker.off": {
+    "subtitle": "subtitles.pgsparky.breaker.off",
+    "sounds": [
+      {
+        "name": "pgsparky:breaker/off1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:breaker/off2",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:breaker/off3",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "breaker.clip": {
+    "subtitle": "subtitles.pgsparky.breaker.clip",
+    "sounds": [
+      {
+        "name": "pgsparky:breaker/clip1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "pgsparky:breaker/clip2",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "fan.whir": {
+    "subtitle": "subtitles.pgsparky.fan.whir",
+    "sounds": [
+      {
+        "name": "pgsparky:fan/whir",
+        "attenuation_distance": 12
+      }
+    ]
+  }
+}

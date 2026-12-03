@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "pgsparky:item/fluorescent_tube",
+    "layer1": "pgsparky:item/fluorescent_tube_glass"
+  }
+}

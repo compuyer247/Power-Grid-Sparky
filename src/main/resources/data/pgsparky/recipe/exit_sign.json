@@ -1,0 +1,30 @@
+{
+  "type": "pgsparky:crafting_shaped_battery",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "G": {
+      "item": "minecraft:green_stained_glass_pane"
+    },
+    "D": {
+      "item": "powergrid:diode"
+    },
+    "B": {
+      "item": "powergrid:portable_battery"
+    },
+    "W": {
+      "item": "powergrid:wire"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "DBD",
+    "SWS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pgsparky:exit_sign"
+  }
+}

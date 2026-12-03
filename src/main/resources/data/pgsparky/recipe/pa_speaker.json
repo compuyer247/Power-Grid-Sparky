@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "pattern": ["WDW", "WDW", "WCW"], "key": { "C": { "item": "powergrid:capacitor" }, "D": { "item": "pgsparky:speaker_driver" }, "W": { "tag": "minecraft:planks" } }, "result": { "id": "pgsparky:pa_speaker", "count": 1 } }

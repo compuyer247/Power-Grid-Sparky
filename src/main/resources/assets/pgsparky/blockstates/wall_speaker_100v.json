@@ -1,0 +1,1 @@
+{ "variants": { "facing=north": { "model": "pgsparky:block/wall_speaker_100v" }, "facing=east": { "model": "pgsparky:block/wall_speaker_100v", "y": 90 }, "facing=south": { "model": "pgsparky:block/wall_speaker_100v", "y": 180 }, "facing=west": { "model": "pgsparky:block/wall_speaker_100v", "y": 270 } } }

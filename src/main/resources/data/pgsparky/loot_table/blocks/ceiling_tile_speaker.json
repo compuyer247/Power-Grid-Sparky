@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "pgsparky:light_ceiling_tile",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "pgsparky:ceiling_tile_speaker",
+                  "properties": {
+                    "light_tile": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "powergrid:ceiling_tile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pgsparky:ceiling_speaker"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "pgsparky:blocks/ceiling_tile_speaker"
+}

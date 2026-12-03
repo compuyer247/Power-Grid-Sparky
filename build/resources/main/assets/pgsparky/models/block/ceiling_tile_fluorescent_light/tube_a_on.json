@@ -1,0 +1,192 @@
+{
+  "parent": "block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "tube": "pgsparky:block/fluorescent/tube",
+    "particle": "pgsparky:block/fluorescent/tube"
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        2.5,
+        1.5
+      ],
+      "to": [
+        6.5,
+        4.5,
+        14.5
+      ],
+      "name": "tube",
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      },
+      "faces": {
+        "east": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            2,
+            13,
+            4
+          ],
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            2,
+            13,
+            4
+          ],
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            2,
+            13,
+            4
+          ],
+          "rotation": 90,
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#tube",
+          "uv": [
+            0,
+            2,
+            13,
+            4
+          ],
+          "rotation": 90,
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4.4,
+        2.4,
+        1
+      ],
+      "to": [
+        6.6,
+        4.6,
+        1.5
+      ],
+      "name": "cap",
+      "faces": {
+        "east": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            2,
+            16,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.4,
+        2.4,
+        14.5
+      ],
+      "to": [
+        6.6,
+        4.6,
+        15
+      ],
+      "name": "cap",
+      "faces": {
+        "east": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            0,
+            16,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#tube",
+          "uv": [
+            14,
+            2,
+            16,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

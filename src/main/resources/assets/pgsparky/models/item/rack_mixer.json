@@ -1,0 +1,1 @@
+{ "parent": "pgsparky:block/module/rack_mixer", "display": { "gui": { "rotation": [0, 180, 0], "translation": [0, 6.6, 0], "scale": [1.1, 1.1, 1.1] } } }

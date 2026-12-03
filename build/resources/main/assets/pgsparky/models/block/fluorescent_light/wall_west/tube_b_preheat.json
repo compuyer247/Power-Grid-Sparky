@@ -1,0 +1,9 @@
+{
+  "parent": "pgsparky:block/fluorescent_light/tube_b_preheat",
+  "transform": {
+    "origin": "center",
+    "rotation": {
+      "z": 90
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "textures": {
+    "fan": "pgsparky:block/exhaust_fan",
+    "grille": "pgsparky:block/exhaust_fan_grille",
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/exhaust_fan"
+  },
+  "elements": [
+    {
+      "from": [
+        9.0,
+        -0.1,
+        7.3
+      ],
+      "to": [
+        10.3,
+        0.1,
+        8.75
+      ],
+      "name": "blade",
+      "faces": {
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.3,
+        -0.1,
+        7.05
+      ],
+      "to": [
+        11.7,
+        0.1,
+        9.2
+      ],
+      "name": "blade",
+      "faces": {
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.7,
+        -0.1,
+        6.85
+      ],
+      "to": [
+        12.9,
+        0.1,
+        9.55
+      ],
+      "name": "blade",
+      "faces": {
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        12.9,
+        -0.1,
+        7.15
+      ],
+      "to": [
+        13.25,
+        0.1,
+        9.3
+      ],
+      "name": "blade",
+      "faces": {
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

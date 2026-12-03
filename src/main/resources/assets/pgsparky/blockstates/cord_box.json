@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "pgsparky:block/cord_box/block"
+    },
+    "facing=east": {
+      "model": "pgsparky:block/cord_box/block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "pgsparky:block/cord_box/block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "pgsparky:block/cord_box/block",
+      "y": 270
+    }
+  }
+}

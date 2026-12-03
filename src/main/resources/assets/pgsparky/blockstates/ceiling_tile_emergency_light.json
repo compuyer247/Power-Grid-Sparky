@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "light_tile=false,maintained=false,status=off": {
+      "model": "pgsparky:block/emergency_light/tile_off"
+    },
+    "light_tile=true,maintained=false,status=off": {
+      "model": "pgsparky:block/emergency_light/tile_off_light"
+    },
+    "light_tile=false,maintained=true,status=off": {
+      "model": "pgsparky:block/emergency_light/tile_off"
+    },
+    "light_tile=true,maintained=true,status=off": {
+      "model": "pgsparky:block/emergency_light/tile_off_light"
+    },
+    "light_tile=false,maintained=false,status=mains": {
+      "model": "pgsparky:block/emergency_light/tile_standby"
+    },
+    "light_tile=true,maintained=false,status=mains": {
+      "model": "pgsparky:block/emergency_light/tile_standby_light"
+    },
+    "light_tile=false,maintained=true,status=mains": {
+      "model": "pgsparky:block/emergency_light/tile_maintained"
+    },
+    "light_tile=true,maintained=true,status=mains": {
+      "model": "pgsparky:block/emergency_light/tile_maintained_light"
+    },
+    "light_tile=false,maintained=false,status=battery": {
+      "model": "pgsparky:block/emergency_light/tile_battery"
+    },
+    "light_tile=true,maintained=false,status=battery": {
+      "model": "pgsparky:block/emergency_light/tile_battery_light"
+    },
+    "light_tile=false,maintained=true,status=battery": {
+      "model": "pgsparky:block/emergency_light/tile_battery"
+    },
+    "light_tile=true,maintained=true,status=battery": {
+      "model": "pgsparky:block/emergency_light/tile_battery_light"
+    },
+    "light_tile=false,maintained=false,status=low": {
+      "model": "pgsparky:block/emergency_light/tile_low"
+    },
+    "light_tile=true,maintained=false,status=low": {
+      "model": "pgsparky:block/emergency_light/tile_low_light"
+    },
+    "light_tile=false,maintained=true,status=low": {
+      "model": "pgsparky:block/emergency_light/tile_low"
+    },
+    "light_tile=true,maintained=true,status=low": {
+      "model": "pgsparky:block/emergency_light/tile_low_light"
+    }
+  }
+}

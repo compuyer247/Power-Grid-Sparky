@@ -1,0 +1,107 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "face": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/raised_center"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/raised_arm_north"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/raised_arm_east"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/raised_arm_south"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/raised_arm_west"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "down",
+            "east": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "east": "true",
+            "south": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/raised_box"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/through_tile"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/through_tile_light"
+      }
+    },
+    {
+      "when": {
+        "face": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/raised_terminal_box"
+      }
+    }
+  ]
+}

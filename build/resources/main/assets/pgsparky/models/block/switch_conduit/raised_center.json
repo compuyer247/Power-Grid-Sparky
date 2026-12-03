@@ -1,0 +1,70 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "c": "pgsparky:block/switch_conduit",
+    "particle": "pgsparky:block/switch_conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        2.25,
+        7
+      ],
+      "to": [
+        9,
+        4.25,
+        9
+      ],
+      "name": "pipe",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            12,
+            8,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            12,
+            8,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            0,
+            12,
+            8,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            12,
+            8,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            12,
+            8,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

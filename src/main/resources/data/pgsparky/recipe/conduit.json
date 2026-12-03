@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CDC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:clay_ball"
+    },
+    "D": {
+      "tag": "c:dyes/light_gray"
+    }
+  },
+  "result": {
+    "id": "pgsparky:conduit",
+    "count": 6
+  }
+}

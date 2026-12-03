@@ -1,0 +1,1020 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "face": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/center"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_north"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_east"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_south"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_west"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "down",
+            "east": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "down",
+            "north": "true",
+            "east": "true",
+            "south": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/box"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "south",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "west",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "north",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west"
+      }
+    },
+    {
+      "when": {
+        "face": "down",
+        "end": "east",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west"
+      }
+    },
+    {
+      "when": {
+        "face": "up"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/center",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_north",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_east",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_south",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_west",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "up",
+            "east": "true",
+            "north": "true",
+            "west": "true"
+          },
+          {
+            "face": "up",
+            "south": "true",
+            "north": "true",
+            "west": "true"
+          },
+          {
+            "face": "up",
+            "south": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "up",
+            "south": "true",
+            "east": "true",
+            "north": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/box",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "north",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "west",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "south",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "up",
+        "end": "east",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "face": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/center",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_north",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_east",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_south",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_west",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "north",
+            "east": "true",
+            "down": "true",
+            "west": "true"
+          },
+          {
+            "face": "north",
+            "up": "true",
+            "down": "true",
+            "west": "true"
+          },
+          {
+            "face": "north",
+            "up": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "north",
+            "up": "true",
+            "east": "true",
+            "down": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/box",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "up"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "down",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "west",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "up",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "north",
+        "end": "east",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "face": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/center",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_north",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "east": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_east",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_south",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "west": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_west",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "south",
+            "east": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "face": "south",
+            "down": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "face": "south",
+            "down": "true",
+            "east": "true",
+            "west": "true"
+          },
+          {
+            "face": "south",
+            "down": "true",
+            "east": "true",
+            "up": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/box",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "up",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "west",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "up"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "down",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "south",
+        "end": "east",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/center",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_north",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_east",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_south",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_west",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "east",
+            "south": "true",
+            "down": "true",
+            "north": "true"
+          },
+          {
+            "face": "east",
+            "up": "true",
+            "down": "true",
+            "north": "true"
+          },
+          {
+            "face": "east",
+            "up": "true",
+            "south": "true",
+            "north": "true"
+          },
+          {
+            "face": "east",
+            "up": "true",
+            "south": "true",
+            "down": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/box",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "up"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "down",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "north",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "up",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "east",
+        "end": "south",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 270,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "face": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/center",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "up": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_north",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "north": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_east",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "down": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_south",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "south": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/arm_west",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "face": "west",
+            "north": "true",
+            "down": "true",
+            "south": "true"
+          },
+          {
+            "face": "west",
+            "up": "true",
+            "down": "true",
+            "south": "true"
+          },
+          {
+            "face": "west",
+            "up": "true",
+            "north": "true",
+            "south": "true"
+          },
+          {
+            "face": "west",
+            "up": "true",
+            "north": "true",
+            "down": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/box",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "up"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "down",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_north",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "south",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_east",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "down"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "up",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_south",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 270,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "face": "west",
+        "end": "north",
+        "double": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/conduit/fitting_west",
+        "x": 270,
+        "y": 270
+      }
+    }
+  ]
+}

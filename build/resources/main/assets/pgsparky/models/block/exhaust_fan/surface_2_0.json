@@ -1,0 +1,331 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fan": "pgsparky:block/exhaust_fan",
+    "grille": "pgsparky:block/exhaust_fan_grille",
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/exhaust_fan"
+  },
+  "elements": [
+    {
+      "from": [
+        0.5,
+        10.5,
+        0.5
+      ],
+      "to": [
+        16,
+        11.0,
+        3.0
+      ],
+      "name": "fascia",
+      "faces": {
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            0.0,
+            8.0,
+            8.0
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            8.0
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            0.0,
+            8.0,
+            8.0
+          ]
+        },
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            8.0
+          ]
+        },
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        10.5,
+        3.0
+      ],
+      "to": [
+        3.0,
+        11.0,
+        16
+      ],
+      "name": "fascia",
+      "faces": {
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            0.0,
+            8.0,
+            8.0
+          ]
+        },
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            0.0,
+            8.0,
+            8.0
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            8.0
+          ]
+        },
+        "up": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            0.0,
+            8.0,
+            4.0
+          ]
+        },
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            4.0,
+            8.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.0,
+        10.7,
+        3.0
+      ],
+      "to": [
+        16,
+        10.95,
+        16
+      ],
+      "name": "grille",
+      "faces": {
+        "down": {
+          "texture": "#grille",
+          "uv": [
+            3.0,
+            0,
+            16,
+            13.0
+          ]
+        },
+        "up": {
+          "texture": "#grille",
+          "uv": [
+            3.0,
+            3.0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.0,
+        11.0,
+        1.0
+      ],
+      "to": [
+        16,
+        16.0,
+        1.5
+      ],
+      "name": "housing wall",
+      "faces": {
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            12.0,
+            0.0,
+            16.0,
+            8.0
+          ]
+        },
+        "south": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            8.0,
+            2.0,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            8.0,
+            0.0,
+            16.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.0,
+        11.0,
+        1.5
+      ],
+      "to": [
+        1.5,
+        16.0,
+        16
+      ],
+      "name": "housing wall",
+      "faces": {
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            8.0,
+            0.0,
+            12.0,
+            8.0
+          ]
+        },
+        "east": {
+          "texture": "#fan",
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        15.5,
+        1.5
+      ],
+      "to": [
+        16,
+        16.0,
+        16
+      ],
+      "name": "housing top",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            0.0,
+            10.0,
+            2.0,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        14.9,
+        15.375
+      ],
+      "to": [
+        16,
+        15.5,
+        16
+      ],
+      "name": "bracket",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            10.0,
+            6.0,
+            12.0
+          ]
+        },
+        "north": {
+          "texture": "#fan",
+          "uv": [
+            6.0,
+            8.0,
+            8.0,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        15.375,
+        14.9,
+        1.5
+      ],
+      "to": [
+        16,
+        15.5,
+        15.375
+      ],
+      "name": "bracket",
+      "faces": {
+        "down": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            8.0,
+            6.0,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#fan",
+          "uv": [
+            4.0,
+            8.0,
+            8.0,
+            12.0
+          ]
+        }
+      }
+    }
+  ]
+}

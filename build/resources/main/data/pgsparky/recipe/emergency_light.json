@@ -1,0 +1,30 @@
+{
+  "type": "pgsparky:crafting_shaped_battery",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:plates/iron"
+    },
+    "W": {
+      "item": "powergrid:wire"
+    },
+    "D": {
+      "item": "powergrid:diode"
+    },
+    "B": {
+      "item": "powergrid:portable_battery"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "pattern": [
+    "SWS",
+    "DBD",
+    " G "
+  ],
+  "result": {
+    "count": 1,
+    "id": "pgsparky:emergency_light"
+  }
+}

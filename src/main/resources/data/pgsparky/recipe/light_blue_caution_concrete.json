@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "minecraft:black_concrete"},
+    {"item": "minecraft:light_blue_dye"}
+  ],
+  "result": {
+    "count": 1,
+    "id": "pgsparky:light_blue_caution_concrete"
+  }
+}

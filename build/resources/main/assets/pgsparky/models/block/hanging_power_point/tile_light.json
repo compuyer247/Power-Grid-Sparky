@@ -1,0 +1,7 @@
+{
+  "parent": "pgsparky:block/hanging_power_point/tile",
+  "textures": {
+    "tile": "pgsparky:block/light_ceiling_tile",
+    "particle": "pgsparky:block/light_ceiling_tile"
+  }
+}

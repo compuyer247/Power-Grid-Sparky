@@ -1,0 +1,1424 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/core"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_neg"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_neg"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_pos"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_pos"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_off"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_preheat"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_on"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_dead"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_off"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_preheat"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_on"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "z",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_dead"
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/core",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_dead",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "ceiling",
+        "axis": "x",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_dead",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/core"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/end_neg"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/link_neg"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/end_pos"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/link_pos"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_off"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_preheat"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_on"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_dead"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_off"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_preheat"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_on"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "z",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_dead"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/core"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/end_neg"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/link_neg"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/end_pos"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/link_pos"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_off"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_preheat"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_on"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_dead"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_off"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_preheat"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_on"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "z",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_dead"
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/core",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/end_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/link_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/end_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/link_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_a_dead",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_pos",
+        "axis": "x",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_west/tube_b_dead",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/core",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/end_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/link_neg",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/end_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/link_pos",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_a_dead",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_preheat",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "wall_neg",
+        "axis": "x",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/wall_east/tube_b_dead",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/core",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_neg",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_neg",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_pos",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_pos",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_preheat",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_dead",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_off",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_preheat",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_on",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "x",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_dead",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/core",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_neg",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_neg",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_pos",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_pos",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_preheat",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_dead",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_off",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_preheat",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_on",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "z",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_dead",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/core",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_neg",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_neg",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_pos",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_pos",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_preheat",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_dead",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_off",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_preheat",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_on",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_pos",
+        "axis": "x",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_dead",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/core",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "link_neg": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_neg",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "link_neg": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_neg",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "link_pos": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/end_pos",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "link_pos": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/link_pos",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_a": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_a": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_preheat",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_a": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_a": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_a_dead",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_b": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_off",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_b": "preheat"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_preheat",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_b": "dim|on"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_on",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "mount": "upright_neg",
+        "axis": "z",
+        "lamp_b": "dead"
+      },
+      "apply": {
+        "model": "pgsparky:block/fluorescent_light/tube_b_dead",
+        "x": 90,
+        "y": 270
+      }
+    }
+  ]
+}

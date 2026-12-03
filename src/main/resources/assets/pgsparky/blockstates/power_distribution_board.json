@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,half=lower,side=left": {
+      "model": "pgsparky:block/power_distribution_board/lower_left"
+    },
+    "facing=north,half=lower,side=right": {
+      "model": "pgsparky:block/power_distribution_board/lower_right"
+    },
+    "facing=north,half=upper,side=left": {
+      "model": "pgsparky:block/power_distribution_board/upper_left"
+    },
+    "facing=north,half=upper,side=right": {
+      "model": "pgsparky:block/power_distribution_board/upper_right"
+    },
+    "facing=east,half=lower,side=left": {
+      "model": "pgsparky:block/power_distribution_board/lower_left",
+      "y": 90
+    },
+    "facing=east,half=lower,side=right": {
+      "model": "pgsparky:block/power_distribution_board/lower_right",
+      "y": 90
+    },
+    "facing=east,half=upper,side=left": {
+      "model": "pgsparky:block/power_distribution_board/upper_left",
+      "y": 90
+    },
+    "facing=east,half=upper,side=right": {
+      "model": "pgsparky:block/power_distribution_board/upper_right",
+      "y": 90
+    },
+    "facing=south,half=lower,side=left": {
+      "model": "pgsparky:block/power_distribution_board/lower_left",
+      "y": 180
+    },
+    "facing=south,half=lower,side=right": {
+      "model": "pgsparky:block/power_distribution_board/lower_right",
+      "y": 180
+    },
+    "facing=south,half=upper,side=left": {
+      "model": "pgsparky:block/power_distribution_board/upper_left",
+      "y": 180
+    },
+    "facing=south,half=upper,side=right": {
+      "model": "pgsparky:block/power_distribution_board/upper_right",
+      "y": 180
+    },
+    "facing=west,half=lower,side=left": {
+      "model": "pgsparky:block/power_distribution_board/lower_left",
+      "y": 270
+    },
+    "facing=west,half=lower,side=right": {
+      "model": "pgsparky:block/power_distribution_board/lower_right",
+      "y": 270
+    },
+    "facing=west,half=upper,side=left": {
+      "model": "pgsparky:block/power_distribution_board/upper_left",
+      "y": 270
+    },
+    "facing=west,half=upper,side=right": {
+      "model": "pgsparky:block/power_distribution_board/upper_right",
+      "y": 270
+    }
+  }
+}

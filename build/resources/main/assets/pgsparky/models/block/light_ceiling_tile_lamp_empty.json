@@ -1,0 +1,1 @@
+{ "parent": "powergrid:block/ceiling_tile/ceiling_tile_light_empty", "textures": { "0": "pgsparky:block/light_ceiling_tile", "particle": "pgsparky:block/light_ceiling_tile" } }

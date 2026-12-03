@@ -1,0 +1,197 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "fix": "pgsparky:block/fluorescent/fixture",
+    "particle": "powergrid:block/ceiling_tile/ceiling_tile"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        8.5,
+        15
+      ],
+      "to": [
+        14,
+        9,
+        16
+      ],
+      "name": "recess_top",
+      "faces": {
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        2,
+        15
+      ],
+      "to": [
+        2,
+        9,
+        16
+      ],
+      "name": "recess_west",
+      "faces": {
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        2,
+        15
+      ],
+      "to": [
+        14.5,
+        9,
+        16
+      ],
+      "name": "recess_east",
+      "faces": {
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        0.5,
+        15
+      ],
+      "to": [
+        8.25,
+        2,
+        16
+      ],
+      "name": "centre blade",
+      "faces": {
+        "north": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

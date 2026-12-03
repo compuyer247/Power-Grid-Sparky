@@ -1,0 +1,733 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "ms": "pgsparky:block/main_shutoff",
+    "ml": "pgsparky:block/main_shutoff_labels",
+    "mm": "pgsparky:block/main_shutoff_meter",
+    "particle": "pgsparky:block/main_shutoff"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        6.0
+      ],
+      "to": [
+        15,
+        13.5,
+        16
+      ],
+      "name": "case",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "cullface": "south"
+        }
+      }
+    },
+    {
+      "from": [
+        3.0,
+        9.6,
+        5.2
+      ],
+      "to": [
+        13.0,
+        13.35,
+        6.0
+      ],
+      "name": "meter",
+      "faces": {
+        "north": {
+          "texture": "#mm",
+          "uv": [
+            0,
+            0,
+            10,
+            3.75
+          ]
+        },
+        "east": {
+          "texture": "#mm",
+          "uv": [
+            0,
+            4,
+            2,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#mm",
+          "uv": [
+            0,
+            4,
+            2,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#mm",
+          "uv": [
+            0,
+            4,
+            2,
+            6
+          ]
+        },
+        "down": {
+          "texture": "#mm",
+          "uv": [
+            0,
+            4,
+            2,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.75,
+        10.1,
+        4.95
+      ],
+      "to": [
+        5.75,
+        11.6,
+        5.2
+      ],
+      "name": "meter button",
+      "faces": {
+        "north": {
+          "texture": "#mm",
+          "uv": [
+            7.25,
+            1.75,
+            9.25,
+            3.25
+          ]
+        },
+        "east": {
+          "texture": "#mm",
+          "uv": [
+            4,
+            4,
+            6,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#mm",
+          "uv": [
+            4,
+            4,
+            6,
+            6
+          ]
+        },
+        "up": {
+          "texture": "#mm",
+          "uv": [
+            4,
+            4,
+            6,
+            6
+          ]
+        },
+        "down": {
+          "texture": "#mm",
+          "uv": [
+            4,
+            4,
+            6,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        0.8,
+        4.0
+      ],
+      "to": [
+        11.5,
+        9.2,
+        6.0
+      ],
+      "name": "main breaker",
+      "faces": {
+        "north": {
+          "texture": "#ml",
+          "uv": [
+            0,
+            0,
+            7,
+            8.375
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#ms",
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        2.2,
+        3.3
+      ],
+      "to": [
+        10,
+        7.8,
+        4.0
+      ],
+      "name": "breaker handle boss",
+      "faces": {
+        "north": {
+          "texture": "#ml",
+          "uv": [
+            7,
+            0,
+            11,
+            5.625
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            0,
+            8,
+            4,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            0,
+            8,
+            4,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            0,
+            8,
+            4,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#ms",
+          "uv": [
+            0,
+            8,
+            4,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.55,
+        12.95,
+        5.92
+      ],
+      "to": [
+        2.0,
+        13.4,
+        6.0
+      ],
+      "name": "cover screw",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        14.0,
+        12.95,
+        5.92
+      ],
+      "to": [
+        14.45,
+        13.4,
+        6.0
+      ],
+      "name": "cover screw",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#ms",
+          "uv": [
+            2,
+            12,
+            4,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.8,
+        13.8,
+        7.4
+      ],
+      "to": [
+        9.2,
+        14.8,
+        9.8
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            10,
+            10,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            10,
+            10,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            10,
+            10,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            10,
+            10,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            10,
+            10,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        14.8,
+        8.0
+      ],
+      "to": [
+        8.6,
+        15.4,
+        9.2
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.8,
+        13.8,
+        11.6
+      ],
+      "to": [
+        9.2,
+        14.8,
+        14.0
+      ],
+      "name": "terminal",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            10,
+            10,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#ms",
+          "uv": [
+            10,
+            10,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            10,
+            10,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            10,
+            10,
+            12,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            10,
+            10,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.4,
+        14.8,
+        12.2
+      ],
+      "to": [
+        8.6,
+        15.4,
+        13.4
+      ],
+      "name": "terminal screw",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            12,
+            10,
+            14,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        13.5,
+        6.5
+      ],
+      "to": [
+        14,
+        13.8,
+        15.5
+      ],
+      "name": "gland plate",
+      "faces": {
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            14,
+            10,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#ms",
+          "uv": [
+            14,
+            10,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            14,
+            10,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            14,
+            10,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            14,
+            10,
+            16,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

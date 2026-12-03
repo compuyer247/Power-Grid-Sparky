@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "pgsparky:block/mic_base",
+    "base": "pgsparky:block/mic_base",
+    "back": "pgsparky:block/mic_base_back",
+    "stalk": "pgsparky:block/mic_stalk",
+    "head": "pgsparky:block/mic_body"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 3], "to": [13, 5, 13],
+      "faces": {
+        "north": { "uv": [3, 8, 13, 13], "texture": "#base" },
+        "south": { "texture": "#back" },
+        "east": { "uv": [3, 8, 13, 13], "texture": "#base" },
+        "west": { "uv": [3, 8, 13, 13], "texture": "#base" },
+        "up": { "texture": "#base" },
+        "down": { "texture": "#base" }
+      }
+    },
+    {
+      "from": [7.5, 5, 7.5], "to": [8.5, 11, 8.5],
+      "faces": {
+        "north": { "texture": "#stalk" }, "south": { "texture": "#stalk" },
+        "east": { "texture": "#stalk" }, "west": { "texture": "#stalk" }
+      }
+    },
+    {
+      "from": [6.5, 11, 5], "to": [9.5, 14, 9],
+      "faces": {
+        "north": { "texture": "#head" }, "south": { "texture": "#head" },
+        "east": { "texture": "#head" }, "west": { "texture": "#head" },
+        "up": { "texture": "#head" }, "down": { "texture": "#head" }
+      }
+    }
+  ]
+}

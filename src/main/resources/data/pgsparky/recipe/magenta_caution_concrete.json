@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "minecraft:black_concrete"},
+    {"item": "minecraft:magenta_dye"}
+  ],
+  "result": {
+    "count": 1,
+    "id": "pgsparky:magenta_caution_concrete"
+  }
+}

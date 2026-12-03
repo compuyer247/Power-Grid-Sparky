@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "pgsparky:block/breaker_box/small"
+    },
+    "facing=east": {
+      "model": "pgsparky:block/breaker_box/small",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "pgsparky:block/breaker_box/small",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "pgsparky:block/breaker_box/small",
+      "y": 270
+    }
+  }
+}

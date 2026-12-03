@@ -1,0 +1,58 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "Apache-2.0"
+
+[[accessTransformers]]
+file = "META-INF/accesstransformer.cfg"
+
+[[mods]]
+modId = "pgsparky"
+version = "1.16.0"
+displayName = "Power Grid: Sparky"
+authors = "decosystem"
+description = '''
+Everything a sparky fits out a shop with, for Create: Power Grid: lighting, power and the PA. Server racks with amps, a music player and an EAS, 100V and 8 ohm speakers. Fluorescent battens, strip lights and troffers whose tubes preheat, blink, strike and slowly wear out; LED panels; a 2 x 2 lighting switchboard that steps 240 V down for the lights with store lights, emergency and power points switches; emergency exit signs and emergency lights that switch to a built-in Portable Battery when the power fails; and caution concrete.
+'''
+logoFile = "logo.png"
+
+[[dependencies.pgsparky]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pgsparky]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pgsparky]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.9,6.1.0)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pgsparky]]
+modId = "powergrid"
+type = "required"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pgsparky]]
+modId = "voicechat"
+type = "optional"
+versionRange = "[1.21.1-2.6.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pgsparky]]
+modId = "sound_physics_remastered"
+type = "optional"
+versionRange = "[1.21.1-1.5.0,)"
+ordering = "NONE"
+side = "CLIENT"

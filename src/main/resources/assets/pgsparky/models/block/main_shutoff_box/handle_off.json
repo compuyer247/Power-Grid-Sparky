@@ -1,0 +1,79 @@
+{
+  "textures": {
+    "ms": "pgsparky:block/main_shutoff",
+    "ml": "pgsparky:block/main_shutoff_labels",
+    "mm": "pgsparky:block/main_shutoff_meter",
+    "particle": "pgsparky:block/main_shutoff"
+  },
+  "elements": [
+    {
+      "from": [
+        7.3,
+        4.45,
+        1.5
+      ],
+      "to": [
+        8.7,
+        5.55,
+        4.0
+      ],
+      "name": "handle",
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          5.0,
+          4.0
+        ]
+      },
+      "faces": {
+        "east": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            8,
+            10,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            8,
+            10,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            8,
+            10,
+            10
+          ]
+        },
+        "down": {
+          "texture": "#ms",
+          "uv": [
+            8,
+            8,
+            10,
+            10
+          ]
+        },
+        "north": {
+          "texture": "#ms",
+          "uv": [
+            10,
+            8,
+            12,
+            10
+          ]
+        }
+      }
+    }
+  ]
+}

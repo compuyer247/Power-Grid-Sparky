@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PDP",
+    "KCK",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "D": {
+      "tag": "c:dyes/orange"
+    },
+    "K": {
+      "tag": "c:copper_coils"
+    },
+    "C": {
+      "item": "powergrid:contactor"
+    }
+  },
+  "result": {
+    "id": "pgsparky:lighting_switchboard",
+    "count": 1
+  }
+}

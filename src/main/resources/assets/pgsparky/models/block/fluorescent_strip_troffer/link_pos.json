@@ -1,0 +1,128 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "tile": "powergrid:block/ceiling_tile/ceiling_tile",
+    "fix": "pgsparky:block/fluorescent/fixture",
+    "particle": "powergrid:block/ceiling_tile/ceiling_tile"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        6.5,
+        15
+      ],
+      "to": [
+        12,
+        7,
+        16
+      ],
+      "name": "recess_top",
+      "faces": {
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        2,
+        15
+      ],
+      "to": [
+        4,
+        7,
+        16
+      ],
+      "name": "recess_west",
+      "faces": {
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        2,
+        15
+      ],
+      "to": [
+        12.5,
+        7,
+        16
+      ],
+      "name": "recess_east",
+      "faces": {
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "pgsparky:block/rack_side",
+    "side": "pgsparky:block/rack_side",
+    "rail": "pgsparky:block/rack_rail",
+    "inside": "pgsparky:block/rack_interior",
+    "rear": "pgsparky:block/rack_back",
+    "nut": "pgsparky:block/rack_port_nut",
+    "xlr": "pgsparky:block/rack_port_xlr",
+    "iec": "pgsparky:block/rack_port_iec",
+    "black_plastic": "pgsparky:block/rack_post_black",
+    "red": "pgsparky:block/rack_post_red",
+    "black": "pgsparky:block/rack_post_black"
+  },
+  "elements": [
+    { "from": [0, 0, 0], "to": [16, 1, 16], "faces": { "north": { "texture": "#side" }, "south": { "texture": "#side" }, "east": { "texture": "#side" }, "west": { "texture": "#side" }, "up": { "texture": "#inside" }, "down": { "texture": "#side" } } },
+    { "from": [1, 1, 13.5], "to": [15, 16, 14.5], "faces": { "north": { "texture": "#inside" }, "south": { "texture": "#rear" } } },
+    { "from": [0, 1, 0], "to": [1, 16, 16], "faces": { "north": { "texture": "#rail" }, "south": { "texture": "#side" }, "east": { "texture": "#inside" }, "west": { "texture": "#side" }, "up": { "texture": "#side" } } },
+    { "from": [15, 1, 0], "to": [16, 16, 16], "faces": { "north": { "texture": "#rail" }, "south": { "texture": "#side" }, "east": { "texture": "#side" }, "west": { "texture": "#inside" }, "up": { "texture": "#side" } } },
+    { "from": [9.5, 12.2, 14.5], "to": [13.5, 14.8, 15], "faces": { "south": { "uv": [0, 0, 16, 10.4], "texture": "#iec" }, "east": { "uv": [1, 1.2, 1.5, 3.8], "texture": "#black_plastic" }, "west": { "uv": [14.5, 1.2, 15, 3.8], "texture": "#black_plastic" }, "up": { "uv": [9.5, 14.5, 13.5, 15], "texture": "#black_plastic" }, "down": { "uv": [9.5, 1, 13.5, 1.5], "texture": "#black_plastic" } } },
+    { "from": [9.9, 12.5, 15], "to": [13.1, 14.5, 15.45], "faces": { "south": { "uv": [1.6, 1.2, 14.4, 9.2], "texture": "#iec" }, "east": { "uv": [0.55, 1.5, 1, 3.5], "texture": "#black_plastic" }, "west": { "uv": [15, 1.5, 15.45, 3.5], "texture": "#black_plastic" }, "up": { "uv": [9.9, 15, 13.1, 15.45], "texture": "#black_plastic" }, "down": { "uv": [9.9, 0.55, 13.1, 1], "texture": "#black_plastic" } } }
+  ]
+}

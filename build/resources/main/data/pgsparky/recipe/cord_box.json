@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "powergrid:socket"
+    },
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:dyes/light_gray"
+    }
+  ],
+  "result": {
+    "id": "pgsparky:cord_box",
+    "count": 1
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fix": "pgsparky:block/fluorescent/fixture",
+    "particle": "pgsparky:block/fluorescent/fixture"
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        14,
+        15
+      ],
+      "to": [
+        11.5,
+        16,
+        16
+      ],
+      "name": "channel",
+      "faces": {
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.0,
+        15,
+        15
+      ],
+      "to": [
+        4.5,
+        15.5,
+        16
+      ],
+      "name": "wing_west",
+      "rotation": {
+        "origin": [
+          4.5,
+          15.5,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5
+      },
+      "faces": {
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        15,
+        15
+      ],
+      "to": [
+        16.0,
+        15.5,
+        16
+      ],
+      "name": "wing_east",
+      "rotation": {
+        "origin": [
+          11.5,
+          15.5,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5
+      },
+      "faces": {
+        "up": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#fix",
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#fix",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

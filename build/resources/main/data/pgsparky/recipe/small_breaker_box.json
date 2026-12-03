@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PWP",
+    "PBP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "W": {
+      "item": "powergrid:wire_connector"
+    },
+    "B": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "result": {
+    "id": "pgsparky:small_breaker_box",
+    "count": 1
+  }
+}

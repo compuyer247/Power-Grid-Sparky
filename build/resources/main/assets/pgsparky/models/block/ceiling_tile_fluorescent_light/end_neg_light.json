@@ -1,0 +1,7 @@
+{
+  "parent": "pgsparky:block/ceiling_tile_fluorescent_light/end_neg",
+  "textures": {
+    "tile": "pgsparky:block/light_ceiling_tile",
+    "particle": "pgsparky:block/light_ceiling_tile"
+  }
+}

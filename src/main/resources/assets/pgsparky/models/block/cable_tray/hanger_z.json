@@ -1,0 +1,181 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "tray": "pgsparky:block/cable_tray",
+    "particle": "pgsparky:block/cable_tray"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        10.5,
+        1.5
+      ],
+      "to": [
+        9,
+        11.5,
+        14.5
+      ],
+      "name": "strut",
+      "faces": {
+        "north": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        11.5,
+        2
+      ],
+      "to": [
+        8.25,
+        16,
+        2.5
+      ],
+      "name": "rod",
+      "faces": {
+        "north": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        11.5,
+        13.5
+      ],
+      "to": [
+        8.25,
+        16,
+        14
+      ],
+      "name": "rod",
+      "faces": {
+        "north": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#tray",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

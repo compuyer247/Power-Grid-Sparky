@@ -1,0 +1,7 @@
+{
+  "parent": "pgsparky:block/exhaust_fan/tile_2_0",
+  "textures": {
+    "tile": "pgsparky:block/light_ceiling_tile",
+    "particle": "pgsparky:block/light_ceiling_tile"
+  }
+}

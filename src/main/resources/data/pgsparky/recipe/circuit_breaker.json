@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "powergrid:lv_switch"
+    },
+    {
+      "item": "powergrid:copper_coil"
+    },
+    {
+      "tag": "c:dyes/white"
+    }
+  ],
+  "result": {
+    "id": "pgsparky:circuit_breaker",
+    "count": 2
+  }
+}

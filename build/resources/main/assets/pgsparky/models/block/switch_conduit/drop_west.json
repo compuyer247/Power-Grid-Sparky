@@ -1,0 +1,160 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "c": "pgsparky:block/switch_conduit",
+    "particle": "pgsparky:block/switch_conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        2.25,
+        2.25,
+        7
+      ],
+      "to": [
+        7,
+        4.25,
+        9
+      ],
+      "name": "along the tile",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 0
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.25,
+        0,
+        7
+      ],
+      "to": [
+        2.25,
+        4.25,
+        9
+      ],
+      "name": "down through the tile",
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#c",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ],
+          "rotation": 270
+        }
+      }
+    },
+    {
+      "from": [
+        0.05000000000000071,
+        -0.4,
+        5.800000000000001
+      ],
+      "to": [
+        2.8000000000000007,
+        0,
+        10.2
+      ],
+      "name": "collar under the tile",
+      "faces": {
+        "down": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ],
+          "rotation": 270
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

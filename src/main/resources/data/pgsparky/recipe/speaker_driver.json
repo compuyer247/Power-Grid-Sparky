@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "pattern": ["PPP", "PCP", "IMI"], "key": { "C": { "item": "powergrid:copper_coil" }, "I": { "tag": "c:plates/iron" }, "M": { "item": "powergrid:magnet" }, "P": { "item": "minecraft:paper" } }, "result": { "id": "pgsparky:speaker_driver", "count": 1 } }

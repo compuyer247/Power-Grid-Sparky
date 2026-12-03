@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "BKB",
+    "PTP"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:brick"
+    },
+    "K": {
+      "tag": "c:copper_coils"
+    },
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "T": {
+      "item": "powergrid:transformer_core"
+    }
+  },
+  "result": {
+    "id": "pgsparky:pole_transformer",
+    "count": 1
+  }
+}

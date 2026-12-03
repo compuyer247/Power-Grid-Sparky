@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    { "rolls": 1.0, "bonus_rolls": 0.0, "conditions": [{ "condition": "minecraft:survives_explosion" }],
+      "entries": [{ "type": "minecraft:item", "name": "pgsparky:light_ceiling_tile" }] },
+    { "rolls": 1.0, "bonus_rolls": 0.0, "conditions": [{ "condition": "minecraft:survives_explosion" }],
+      "entries": [{ "type": "minecraft:item", "name": "powergrid:solar_panel" }] }
+  ],
+  "random_sequence": "pgsparky:blocks/light_ceiling_tile_solar"
+}

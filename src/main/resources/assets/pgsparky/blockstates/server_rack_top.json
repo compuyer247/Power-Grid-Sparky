@@ -1,0 +1,1 @@
+{ "variants": { "facing=north": { "model": "pgsparky:block/server_rack_top" }, "facing=east": { "model": "pgsparky:block/server_rack_top", "y": 90 }, "facing=south": { "model": "pgsparky:block/server_rack_top", "y": 180 }, "facing=west": { "model": "pgsparky:block/server_rack_top", "y": 270 } } }

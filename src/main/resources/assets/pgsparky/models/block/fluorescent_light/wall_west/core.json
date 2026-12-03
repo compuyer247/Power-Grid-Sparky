@@ -1,0 +1,9 @@
+{
+  "parent": "pgsparky:block/fluorescent_light/core",
+  "transform": {
+    "origin": "center",
+    "rotation": {
+      "z": 90
+    }
+  }
+}

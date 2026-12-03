@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "pgsparky:block/light_ceiling_tile",
+    "tile": "pgsparky:block/light_ceiling_tile",
+    "grille": "pgsparky:block/ceiling_speaker_grille_light",
+    "can": "pgsparky:block/rack_side",
+    "positive": "pgsparky:block/terminal_positive",
+    "common": "pgsparky:block/terminal_common"
+  },
+  "elements": [
+    { "from": [0, 0, 0], "to": [16, 2, 16], "faces": { "north": { "uv": [8, 0, 16, 1], "texture": "#tile" }, "east": { "uv": [8, 1, 16, 2], "texture": "#tile" }, "south": { "uv": [8, 2, 16, 3], "texture": "#tile" }, "west": { "uv": [8, 3, 16, 4], "texture": "#tile" }, "up": { "uv": [8, 8, 0, 0], "texture": "#tile" }, "down": { "uv": [0, 0, 16, 16], "texture": "#grille" } } },
+    { "from": [1.9, -0.45, 3.5], "to": [14.1, 0, 12.5], "faces": { "down": { "texture": "#grille" }, "north": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "south": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "east": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "west": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" } } },
+    { "from": [3.5, -0.45, 1.9], "to": [12.5, 0, 14.1], "faces": { "down": { "texture": "#grille" }, "north": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "south": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "east": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "west": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" } } },
+    { "from": [2.6, -0.45, 2.6], "to": [13.4, 0, 13.4], "faces": { "down": { "texture": "#grille" }, "north": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "south": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "east": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "west": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" } } },
+    { "from": [3.3, -0.85, 4.6], "to": [12.7, -0.45, 11.4], "faces": { "down": { "texture": "#grille" }, "north": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "south": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "east": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "west": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" } } },
+    { "from": [4.6, -0.85, 3.3], "to": [11.4, -0.45, 12.7], "faces": { "down": { "texture": "#grille" }, "north": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "south": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "east": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "west": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" } } },
+    { "from": [3.9, -0.85, 3.9], "to": [12.1, -0.45, 12.1], "faces": { "down": { "texture": "#grille" }, "north": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "south": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "east": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" }, "west": { "uv": [7.8, 1.7, 8.2, 2], "texture": "#grille" } } },
+    { "from": [3, 2, 3], "to": [13, 7, 13], "faces": { "north": { "uv": [3, 9, 13, 14], "texture": "#can" }, "south": { "uv": [3, 9, 13, 14], "texture": "#can" }, "east": { "uv": [3, 9, 13, 14], "texture": "#can" }, "west": { "uv": [3, 9, 13, 14], "texture": "#can" }, "up": { "uv": [3, 3, 13, 13], "texture": "#can" } } },
+    { "from": [4, 7, 6], "to": [7, 9, 10], "faces": { "north": { "uv": [9, 7, 12, 9], "texture": "#positive" }, "south": { "uv": [4, 7, 7, 9], "texture": "#positive" }, "east": { "uv": [6, 7, 10, 9], "texture": "#positive" }, "west": { "uv": [6, 7, 10, 9], "texture": "#positive" }, "up": { "uv": [4, 6, 7, 10], "texture": "#positive" } } },
+    { "from": [9, 7, 6], "to": [12, 9, 10], "faces": { "north": { "uv": [4, 7, 7, 9], "texture": "#common" }, "south": { "uv": [9, 7, 12, 9], "texture": "#common" }, "east": { "uv": [6, 7, 10, 9], "texture": "#common" }, "west": { "uv": [6, 7, 10, 9], "texture": "#common" }, "up": { "uv": [9, 6, 12, 10], "texture": "#common" } } }
+  ]
+}

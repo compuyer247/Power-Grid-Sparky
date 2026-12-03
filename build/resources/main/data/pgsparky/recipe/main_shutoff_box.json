@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PHP",
+    "KTK",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "H": {
+      "item": "powergrid:hv_breaker"
+    },
+    "K": {
+      "tag": "c:copper_coils"
+    },
+    "T": {
+      "item": "powergrid:transformer_core"
+    }
+  },
+  "result": {
+    "id": "pgsparky:main_shutoff_box",
+    "count": 1
+  }
+}

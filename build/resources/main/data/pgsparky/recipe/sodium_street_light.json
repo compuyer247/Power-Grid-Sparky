@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PKP",
+    "GDG"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "K": {
+      "tag": "c:copper_coils"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "D": {
+      "tag": "c:dyes/orange"
+    }
+  },
+  "result": {
+    "id": "pgsparky:sodium_street_light",
+    "count": 1
+  }
+}

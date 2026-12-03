@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "light_tile=false": { "model": "pgsparky:block/ceiling_tile_speaker" },
+    "light_tile=true": { "model": "pgsparky:block/ceiling_tile_speaker_light" }
+  }
+}

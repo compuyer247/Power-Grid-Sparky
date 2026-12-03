@@ -1,0 +1,79 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_post"
+      }
+    },
+    {
+      "when": {
+        "crossarm": "north"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_crossarm"
+      }
+    },
+    {
+      "when": {
+        "crossarm": "east"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_crossarm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "crossarm": "south"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_crossarm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "crossarm": "west"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_crossarm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "crossarm": "small_north"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_small_crossarm"
+      }
+    },
+    {
+      "when": {
+        "crossarm": "small_east"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_small_crossarm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "crossarm": "small_south"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_small_crossarm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "crossarm": "small_west"
+      },
+      "apply": {
+        "model": "pgsparky:block/utility_pole/acacia_small_crossarm",
+        "y": 270
+      }
+    }
+  ]
+}

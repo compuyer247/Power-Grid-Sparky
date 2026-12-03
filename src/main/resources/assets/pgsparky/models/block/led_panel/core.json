@@ -1,0 +1,160 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "led": "pgsparky:block/led/panel",
+    "particle": "pgsparky:block/led/panel"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        15.25,
+        1
+      ],
+      "to": [
+        12,
+        16,
+        15
+      ],
+      "name": "back",
+      "faces": {
+        "up": {
+          "texture": "#led",
+          "uv": [
+            8,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        14.5,
+        1
+      ],
+      "to": [
+        4.75,
+        15.25,
+        15
+      ],
+      "name": "rim_west",
+      "faces": {
+        "down": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        11.25,
+        14.5,
+        1
+      ],
+      "to": [
+        12,
+        15.25,
+        15
+      ],
+      "name": "rim_east",
+      "faces": {
+        "down": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#led",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.75,
+        14.75,
+        1
+      ],
+      "to": [
+        11.25,
+        15.25,
+        15
+      ],
+      "name": "diffuser",
+      "faces": {
+        "down": {
+          "texture": "#led",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

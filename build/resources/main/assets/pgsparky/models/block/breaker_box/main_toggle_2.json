@@ -1,0 +1,68 @@
+{
+  "textures": {
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/breaker_box"
+  },
+  "elements": [
+    {
+      "from": [
+        11.6,
+        6.68,
+        7.9
+      ],
+      "to": [
+        14.8,
+        7.52,
+        9.6
+      ],
+      "name": "toggle",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            6,
+            12,
+            8,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            6,
+            12,
+            8,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            6,
+            12,
+            8,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            6,
+            12,
+            8,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#bb",
+          "uv": [
+            6,
+            12,
+            8,
+            14
+          ]
+        }
+      }
+    }
+  ]
+}

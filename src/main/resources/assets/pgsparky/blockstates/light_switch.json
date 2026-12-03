@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,powered=false": {
+      "model": "pgsparky:block/light_switch/off"
+    },
+    "facing=north,powered=true": {
+      "model": "pgsparky:block/light_switch/on"
+    },
+    "facing=east,powered=false": {
+      "model": "pgsparky:block/light_switch/off",
+      "y": 90
+    },
+    "facing=east,powered=true": {
+      "model": "pgsparky:block/light_switch/on",
+      "y": 90
+    },
+    "facing=south,powered=false": {
+      "model": "pgsparky:block/light_switch/off",
+      "y": 180
+    },
+    "facing=south,powered=true": {
+      "model": "pgsparky:block/light_switch/on",
+      "y": 180
+    },
+    "facing=west,powered=false": {
+      "model": "pgsparky:block/light_switch/off",
+      "y": 270
+    },
+    "facing=west,powered=true": {
+      "model": "pgsparky:block/light_switch/on",
+      "y": 270
+    }
+  }
+}

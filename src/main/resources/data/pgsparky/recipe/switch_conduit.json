@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "pgsparky:conduit"
+    },
+    {
+      "item": "pgsparky:conduit"
+    },
+    {
+      "tag": "c:dyes/red"
+    }
+  ],
+  "result": {
+    "id": "pgsparky:switch_conduit",
+    "count": 2
+  }
+}

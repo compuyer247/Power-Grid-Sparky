@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "pgsparky_utility_pole",
+  "pattern": [
+    "L",
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:acacia_log"
+    }
+  },
+  "result": {
+    "id": "pgsparky:acacia_utility_pole",
+    "count": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "pgsparky:block/fluorescent_light/link_pos",
+  "transform": {
+    "origin": "center",
+    "rotation": {
+      "z": 90
+    }
+  }
+}

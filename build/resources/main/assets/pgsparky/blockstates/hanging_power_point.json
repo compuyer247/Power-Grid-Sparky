@@ -1,0 +1,364 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "tile": "false",
+        "length": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/hanging"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "tile": "false",
+        "length": "0",
+        "on": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_off"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "tile": "false",
+        "length": "0",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_off"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "tile": "false",
+        "length": "0",
+        "on": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_on"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "tile": "false",
+        "length": "0",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_on"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "tile": "false",
+        "length": "1|2|3|4|5|6|7|8"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/let_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile_light"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "false",
+        "length": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/hanging",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "false",
+        "length": "0",
+        "on": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_off",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "false",
+        "length": "0",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_off",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "false",
+        "length": "0",
+        "on": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_on",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "false",
+        "length": "0",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_on",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "false",
+        "length": "1|2|3|4|5|6|7|8"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/let_down",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile_light",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "false",
+        "length": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/hanging",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "false",
+        "length": "0",
+        "on": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_off",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "false",
+        "length": "0",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_off",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "false",
+        "length": "0",
+        "on": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_on",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "false",
+        "length": "0",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_on",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "false",
+        "length": "1|2|3|4|5|6|7|8"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/let_down",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile_light",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "false",
+        "length": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/hanging",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "false",
+        "length": "0",
+        "on": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "false",
+        "length": "0",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "false",
+        "length": "0",
+        "on": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/switch_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "false",
+        "length": "0",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/neon_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "false",
+        "length": "1|2|3|4|5|6|7|8"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/let_down",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/hanging_power_point/tile_light",
+        "y": 270
+      }
+    }
+  ]
+}

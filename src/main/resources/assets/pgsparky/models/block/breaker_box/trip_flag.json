@@ -1,0 +1,32 @@
+{
+  "textures": {
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/breaker_box"
+  },
+  "elements": [
+    {
+      "from": [
+        14.2,
+        5.65,
+        9.28
+      ],
+      "to": [
+        15.0,
+        6.05,
+        9.3
+      ],
+      "name": "indicator",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            4,
+            14,
+            6,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

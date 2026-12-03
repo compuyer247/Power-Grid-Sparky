@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "redstone", "pattern": ["IDI", " X "], "key": { "D": { "item": "pgsparky:speaker_driver" }, "I": { "tag": "c:plates/iron" }, "X": { "item": "powergrid:copper_coil" } }, "result": { "id": "pgsparky:ceiling_speaker", "count": 1 } }

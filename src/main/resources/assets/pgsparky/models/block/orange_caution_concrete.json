@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "pgsparky:block/orange_caution_concrete"
+  }
+}

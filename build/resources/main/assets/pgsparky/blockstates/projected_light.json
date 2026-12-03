@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "bright=true": {
+      "model": "minecraft:block/air"
+    },
+    "bright=false": {
+      "model": "minecraft:block/air"
+    }
+  }
+}

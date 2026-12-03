@@ -1,0 +1,1 @@
+{ "variants": { "state=empty": { "model": "pgsparky:block/light_ceiling_tile_lamp_empty" }, "state=lamp": { "model": "pgsparky:block/light_ceiling_tile_lamp" }, "state=lamp_low_power": { "model": "pgsparky:block/light_ceiling_tile_lamp" }, "state=lamp_on": { "model": "pgsparky:block/light_ceiling_tile_lamp" } } }

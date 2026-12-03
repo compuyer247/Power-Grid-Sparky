@@ -1,0 +1,249 @@
+plugins {
+    id("java-library")
+    id("idea")
+    id("net.neoforged.moddev") version "2.0.148"
+}
+
+version = mod_version
+group = mod_group
+
+base {
+    archivesName = "${mod_id}-neoforge-${minecraft_version}"
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+File libsDir = file("libs")
+libsDir.mkdirs()
+
+def findPowerGridJar = { ->
+    libsDir.listFiles()?.find { File f ->
+        String n = f.name.toLowerCase()
+        n.endsWith(".jar") && (n.contains("powergrid") || n.contains("power-grid") || n.contains("power_grid"))
+    }
+}
+
+def downloadPowerGridJar = { ->
+    String query = "loaders=%5B%22neoforge%22%5D&game_versions=%5B%22${minecraft_version}%22%5D"
+    URL api = URI.create("https://api.modrinth.com/v2/project/${powergrid_modrinth_id}/version?${query}").toURL()
+    logger.lifecycle("Power Grid jar not found in ./libs - fetching ${powergrid_version} from Modrinth...")
+    URLConnection connection = api.openConnection()
+    connection.setRequestProperty("User-Agent", "pgsparky-build/${mod_version}")
+    def versions = new groovy.json.JsonSlurper().parse(connection.getInputStream())
+    def match = versions.find { it.version_number == powergrid_version } ?:
+            versions.find { (it.version_number as String).contains(powergrid_version as String) }
+    if (match == null) {
+        throw new GradleException("Couldn't find Power Grid ${powergrid_version} for NeoForge ${minecraft_version} on Modrinth. " +
+                "Copy the Power Grid jar from your mods folder into ./libs and build again.")
+    }
+    def file = match.files.find { it.primary } ?: match.files[0]
+    File target = new File(libsDir, file.filename as String)
+    URI.create(file.url as String).toURL().withInputStream { input ->
+        target.withOutputStream { output -> output << input }
+    }
+    logger.lifecycle("Downloaded ${target.name}")
+    return target
+}
+
+File powerGridJar = findPowerGridJar()
+if (powerGridJar == null) {
+    try {
+        powerGridJar = downloadPowerGridJar()
+    } catch (GradleException e) {
+        throw e
+    } catch (Exception e) {
+        throw new GradleException("Couldn't download Power Grid (${e.message}). " +
+                "Copy the Power Grid NeoForge 1.21.1 jar from your mods folder into ./libs and build again.", e)
+    }
+}
+
+neoForge {
+    version = neo_version
+
+    parchment {
+        minecraftVersion = parchment_minecraft_version
+        mappingsVersion = parchment_version
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+            sourceSet(sourceSets.test)
+        }
+    }
+
+    runs {
+        configureEach {
+            systemProperty("forge.logging.markers", "REGISTRIES")
+            logLevel = org.slf4j.event.Level.INFO
+        }
+
+        client {
+            client()
+        }
+
+        server {
+            server()
+            gameDirectory = project.file("run/server")
+            programArgument("--nogui")
+        }
+
+        packCheck {
+            client()
+            gameDirectory = layout.buildDirectory.dir("pack-run")
+        }
+
+        gameTestServer {
+            type = "gameTestServer"
+            sourceSet = sourceSets.test
+            systemProperty("neoforge.enabledGameTestNamespaces", mod_id)
+        }
+
+        audioProbe {
+            client()
+            sourceSet = sourceSets.test
+            systemProperty("gridaudio.audioProbe", "true")
+        }
+
+        def mpDir = layout.buildDirectory.dir("mp-run/state").get().asFile.absolutePath
+        mpServer {
+            server()
+            sourceSet = sourceSets.test
+            gameDirectory = layout.buildDirectory.dir("mp-run/server")
+            programArgument("--nogui")
+            systemProperty("gridaudio.mpDir", mpDir)
+        }
+        mpClientA {
+            client()
+            sourceSet = sourceSets.test
+            gameDirectory = layout.buildDirectory.dir("mp-run/alpha")
+            programArguments.addAll("--username", "MpAlpha", "--quickPlayMultiplayer", "127.0.0.1:25599")
+            systemProperty("gridaudio.mpDir", mpDir)
+        }
+        mpClientB {
+            client()
+            sourceSet = sourceSets.test
+            gameDirectory = layout.buildDirectory.dir("mp-run/beta")
+            programArguments.addAll("--username", "MpBeta", "--quickPlayMultiplayer", "127.0.0.1:25599")
+            systemProperty("gridaudio.mpDir", mpDir)
+        }
+
+        libraryProbe {
+            client()
+            sourceSet = sourceSets.test
+            gameDirectory = layout.buildDirectory.dir("library-run")
+            systemProperty("gridaudio.libraryProbe", "true")
+        }
+
+        visualProbe {
+            client()
+            sourceSet = sourceSets.test
+            gameDirectory = layout.buildDirectory.dir("visual-run")
+            systemProperty("gridaudio.visualProbe", "true")
+        }
+    }
+
+    addModdingDependenciesTo(sourceSets.test)
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = "https://api.modrinth.com/maven" } }
+        filter { includeGroup("maven.modrinth") }
+    }
+    maven { url = "https://maven.createmod.net" }
+    maven { url = "https://maven.ithundxr.dev/snapshots" }
+    maven { url = "https://maven.tterrag.com/" }
+    maven { url = "https://maven.architectury.dev" }
+    maven { url = "https://maven.maxhenkel.de/repository/public" }
+    mavenCentral()
+}
+
+configurations {
+    bundled { transitive = false }
+}
+
+dependencies {
+    implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    implementation("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}") { transitive = false }
+    compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}") { transitive = false }
+    runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}") { transitive = false }
+    implementation("com.tterrag.registrate:Registrate:${registrate_version}") { transitive = false }
+
+    implementation(files(powerGridJar))
+    implementation("dev.architectury:architectury-neoforge:${architectury_version}")
+
+    compileOnly("de.maxhenkel.voicechat:voicechat-api:${voicechat_api_version}")
+    testCompileOnly("de.maxhenkel.voicechat:voicechat-api:${voicechat_api_version}")
+    runtimeOnly("maven.modrinth:simple-voice-chat:${voicechat_modrinth}")
+
+    compileOnly("maven.modrinth:sound-physics-remastered:${soundphysics_modrinth}")
+    runtimeOnly("maven.modrinth:sound-physics-remastered:${soundphysics_modrinth}")
+
+    bundled("net.sf.sociaal:freetts:${freetts_version}")
+    implementation("net.sf.sociaal:freetts:${freetts_version}")
+    additionalRuntimeClasspath("net.sf.sociaal:freetts:${freetts_version}")
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            create_version_range   : create_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+    options.release = 21
+}
+
+tasks.named("jar") {
+    from("LICENSE", "NOTICE")
+    from({ configurations.bundled.collect { zipTree(it) } }) {
+        exclude("META-INF/*.SF", "META-INF/*.RSA", "META-INF/*.DSA", "META-INF/MANIFEST.MF")
+
+        exclude("com/sun/speech/freetts/en/us/cmu_time_awb/*.bin")
+        exclude("com/sun/speech/freetts/en/us/cmu_us_kal/cmu_us_kal.bin")
+        exclude("com/sun/speech/freetts/en/us/cmudict04*")
+    }
+}
+
+tasks.register("mpWriteClasspaths") {
+    dependsOn("testClasses", "prepareMpServerRun", "prepareMpClientARun", "prepareMpClientBRun")
+    doLast {
+        ["mpServer", "mpClientA", "mpClientB"].each { run ->
+            def modulesOnly = configurations.getByName("${run}ModulesOnly").files
+            def entries = sourceSets.test.runtimeClasspath.files.findAll { !modulesOnly.contains(it) && it.exists() }
+            def joined = entries.collect { it.absolutePath.replace("\\", "\\\\") }.join(";")
+            def out = layout.buildDirectory.file("mp-run/${run}.cp").get().asFile
+            out.parentFile.mkdirs()
+            def modDirs = (sourceSets.main.output.files + sourceSets.test.output.files).findAll { it.exists() }
+                    .collect { "${mod_id}%%" + it.absolutePath.replace("\\", "\\\\") }.join(";")
+            out.text = "-cp\n\"${joined}\"\n\"-Dfml.modFolders=${modDirs}\"\n"
+        }
+    }
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}

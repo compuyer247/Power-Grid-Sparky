@@ -1,0 +1,7 @@
+Grid Audio includes FreeTTS 1.2.2 (net.sf.sociaal:freetts), used to speak EAS alert messages.
+
+FreeTTS is a speech synthesis system written in Java, based on Flite (CMU), with portions
+Copyright Sun Microsystems, Inc. and Carnegie Mellon University. It is distributed under a
+BSD-style license; the full terms are published with the FreeTTS project on SourceForge.
+
+Only the "kevin16" diphone voice and the CMU lexicon are included.

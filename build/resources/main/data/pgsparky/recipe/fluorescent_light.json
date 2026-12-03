@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "AKA"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "K": {
+      "tag": "c:copper_coils"
+    }
+  },
+  "result": {
+    "id": "pgsparky:fluorescent_light",
+    "count": 2
+  }
+}

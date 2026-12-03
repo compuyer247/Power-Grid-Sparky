@@ -1,0 +1,7 @@
+{
+  "parent": "pgsparky:block/fluorescent_strip_troffer/link_pos",
+  "textures": {
+    "tile": "pgsparky:block/light_ceiling_tile",
+    "particle": "pgsparky:block/light_ceiling_tile"
+  }
+}

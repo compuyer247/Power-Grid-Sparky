@@ -1,0 +1,461 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "size": "1",
+        "part": "0",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_1_0"
+      }
+    },
+    {
+      "when": {
+        "size": "1",
+        "part": "0",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_1_0"
+      }
+    },
+    {
+      "when": {
+        "size": "1",
+        "part": "0",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_1_0_light"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "0",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_2_0"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "0",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_0"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "0",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_0_light"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "1",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_2_1"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "1",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_1"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "1",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_1_light"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "2",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_2_2"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "2",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_2"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "2",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_2_light"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "3",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_2_3"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "3",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_3"
+      }
+    },
+    {
+      "when": {
+        "size": "2",
+        "part": "3",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_2_3_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "0",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_0"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "0",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_0"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "0",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_0_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "1",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_1"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "1",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_1"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "1",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_1_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "2",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_2"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "2",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_2"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "2",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_2_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "3",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_3"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "3",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_3"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "3",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_3_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "4",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_4"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "4",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_4"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "4",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_4_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "5",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_5"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "5",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_5"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "5",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_5_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "6",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_6"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "6",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_6"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "6",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_6_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "7",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_7"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "7",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_7"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "7",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_7_light"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "8",
+        "in_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/surface_3_8"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "8",
+        "in_tile": "true",
+        "light_tile": "false"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_8"
+      }
+    },
+    {
+      "when": {
+        "size": "3",
+        "part": "8",
+        "in_tile": "true",
+        "light_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/tile_3_8_light"
+      }
+    },
+    {
+      "when": {
+        "master": "true",
+        "in_tile": "true"
+      },
+      "apply": {
+        "model": "pgsparky:block/exhaust_fan/terminals"
+      }
+    }
+  ]
+}

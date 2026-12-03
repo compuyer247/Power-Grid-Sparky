@@ -1,0 +1,355 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "planks": "minecraft:block/oak_planks",
+    "pole": "pgsparky:block/utility_pole",
+    "particle": "#planks"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        7.5,
+        5.75
+      ],
+      "to": [
+        16,
+        11.5,
+        10.25
+      ],
+      "name": "crossarm",
+      "faces": {
+        "north": {
+          "texture": "#planks",
+          "uv": [
+            0,
+            4,
+            16,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#planks",
+          "uv": [
+            0,
+            4,
+            16,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#planks",
+          "uv": [
+            0,
+            5.75,
+            16,
+            10.25
+          ]
+        },
+        "down": {
+          "texture": "#planks",
+          "uv": [
+            0,
+            5.75,
+            16,
+            10.25
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        -3.35,
+        3.65,
+        7.5
+      ],
+      "to": [
+        6.55,
+        4.35,
+        8.5
+      ],
+      "name": "brace",
+      "rotation": {
+        "angle": -45,
+        "axis": "z",
+        "origin": [
+          1.6,
+          4.0,
+          8.0
+        ]
+      },
+      "faces": {
+        "north": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        9.45,
+        3.65,
+        7.5
+      ],
+      "to": [
+        19.35,
+        4.35,
+        8.5
+      ],
+      "name": "brace",
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          14.4,
+          4.0,
+          8.0
+        ]
+      },
+      "faces": {
+        "north": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#pole",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.6,
+        0.2,
+        7.3
+      ],
+      "to": [
+        5.2,
+        1.6,
+        8.7
+      ],
+      "name": "brace bolt",
+      "faces": {
+        "north": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.8,
+        0.2,
+        7.3
+      ],
+      "to": [
+        11.4,
+        1.6,
+        8.7
+      ],
+      "name": "brace bolt",
+      "faces": {
+        "north": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        },
+        "down": {
+          "texture": "#pole",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

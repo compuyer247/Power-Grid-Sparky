@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "pgsparky:block/insulator_rack/block"
+    },
+    "facing=east": {
+      "model": "pgsparky:block/insulator_rack/block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "pgsparky:block/insulator_rack/block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "pgsparky:block/insulator_rack/block",
+      "y": 270
+    }
+  }
+}

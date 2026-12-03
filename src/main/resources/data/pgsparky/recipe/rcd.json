@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "powergrid:lv_switch"
+    },
+    {
+      "item": "powergrid:copper_coil"
+    },
+    {
+      "item": "minecraft:comparator"
+    },
+    {
+      "tag": "c:dyes/blue"
+    }
+  ],
+  "result": {
+    "id": "pgsparky:rcd",
+    "count": 1
+  }
+}

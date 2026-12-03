@@ -1,0 +1,173 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "c": "pgsparky:block/conduit",
+    "particle": "pgsparky:block/conduit"
+  },
+  "elements": [
+    {
+      "from": [
+        6.300000000000001,
+        0.1,
+        13.2
+      ],
+      "to": [
+        9.7,
+        2.7,
+        15.5
+      ],
+      "name": "adaptor",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.699999999999999,
+        0.05,
+        15.5
+      ],
+      "to": [
+        10.3,
+        3.0,
+        16.3
+      ],
+      "name": "gland nut",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            8,
+            8,
+            12,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#c",
+          "uv": [
+            12,
+            8,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7.199999999999999,
+        0.45,
+        16.3
+      ],
+      "to": [
+        8.8,
+        2.05,
+        18.5
+      ],
+      "name": "spigot",
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#c",
+          "uv": [
+            8,
+            0,
+            12,
+            4
+          ]
+        }
+      }
+    }
+  ]
+}

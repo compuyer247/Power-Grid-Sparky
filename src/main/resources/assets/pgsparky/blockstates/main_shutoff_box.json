@@ -1,0 +1,340 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/lower"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/upper"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "breaker": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_off"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "breaker": "on"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_on"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "upper",
+        "breaker": "tripped"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_tripped"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "setting": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_0"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "setting": "1"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "lower",
+        "setting": "2"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/lower",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/upper",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "breaker": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_off",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "breaker": "on"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_on",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "upper",
+        "breaker": "tripped"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_tripped",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "setting": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "setting": "1"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "lower",
+        "setting": "2"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/lower",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/upper",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "breaker": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_off",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "breaker": "on"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_on",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "upper",
+        "breaker": "tripped"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_tripped",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "setting": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "setting": "1"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "lower",
+        "setting": "2"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/lower",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/upper",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "breaker": "off"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_off",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "breaker": "on"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "upper",
+        "breaker": "tripped"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/handle_tripped",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "setting": "0"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "setting": "1"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "lower",
+        "setting": "2"
+      },
+      "apply": {
+        "model": "pgsparky:block/main_shutoff_box/selector_2",
+        "y": 270
+      }
+    }
+  ]
+}

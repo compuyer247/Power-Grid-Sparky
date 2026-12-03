@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "pgsparky:block/rack_side",
+    "side": "pgsparky:block/rack_side",
+    "rail": "pgsparky:block/rack_rail",
+    "inside": "pgsparky:block/rack_interior",
+    "rear": "pgsparky:block/rack_back",
+    "nut": "pgsparky:block/rack_port_nut",
+    "xlr": "pgsparky:block/rack_port_xlr",
+    "iec": "pgsparky:block/rack_port_iec",
+    "black_plastic": "pgsparky:block/rack_post_black",
+    "red": "pgsparky:block/rack_post_red",
+    "black": "pgsparky:block/rack_post_black"
+  },
+  "elements": [
+    { "from": [13, 8, 14.5], "to": [16, 11, 15], "faces": { "south": { "uv": [0, 0, 16, 16], "texture": "#xlr" }, "east": { "uv": [1, 5, 1.5, 8], "texture": "#nut" }, "west": { "uv": [14.5, 5, 15, 8], "texture": "#nut" }, "up": { "uv": [13, 14.5, 16, 15], "texture": "#nut" }, "down": { "uv": [13, 1, 16, 1.5], "texture": "#nut" } } },
+    { "from": [13.45, 8.45, 15], "to": [15.55, 10.55, 15.7], "faces": { "south": { "uv": [2.4, 2.4, 13.6, 13.6], "texture": "#xlr" }, "east": { "uv": [0.3, 5.45, 1, 7.55], "texture": "#nut" }, "west": { "uv": [15, 5.45, 15.7, 7.55], "texture": "#nut" }, "up": { "uv": [13.45, 15, 15.55, 15.7], "texture": "#nut" }, "down": { "uv": [13.45, 0.3, 15.55, 1], "texture": "#nut" } } }
+  ]
+}

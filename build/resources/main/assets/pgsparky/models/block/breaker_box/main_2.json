@@ -1,0 +1,128 @@
+{
+  "textures": {
+    "bb": "pgsparky:block/breaker_box",
+    "particle": "pgsparky:block/breaker_box"
+  },
+  "elements": [
+    {
+      "from": [
+        10.45,
+        5,
+        9.9
+      ],
+      "to": [
+        15.95,
+        10,
+        13.4
+      ],
+      "name": "main switch body",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        5.3,
+        9.3
+      ],
+      "to": [
+        15.9,
+        9.8,
+        9.9
+      ],
+      "name": "main switch front",
+      "faces": {
+        "north": {
+          "texture": "#bb",
+          "uv": [
+            6,
+            14,
+            8,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#bb",
+          "uv": [
+            0,
+            12,
+            4,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}
